@@ -1,104 +1,70 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl" data-theme="liquid">
+<html lang="fa" dir="rtl" data-theme="studio">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#0b182c" />
+  <meta name="theme-color" content="#0e1117" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="هم‌قدم" />
   <title>هم‌قدم | میز کار هوشمند مطالعه و تمرکز</title>
 
-  <!-- لوگوی وکتوری هم‌قدم برای تب مرورگر -->
-  <link id="svgFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230B182C'/%3E%3Cpath d='M64 16V25M47 22L53 28M81 22L75 28' stroke='%235FE3B3' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='64' cy='38' r='9.5' fill='%23F47D4B'/%3E%3Cpath d='M41 58C47 49 55 50 64 53.5C73 50 81 49 87 58L64 69Z' fill='%2345C897'/%3E%3Cpath d='M20 65C20 61 24 60 29 61L64 73L99 61C104 60 108 61 108 65L111 91C111 94 108 95 104 94C89 91 74 93 64 102C54 93 39 91 24 94C20 95 17 94 17 91Z' fill='%23163B68'/%3E%3Cpath d='M82 82L92 82L92 108L87 103L82 108Z' fill='%2345C897'/%3E%3Cpath d='M27 59C27 55 30 53 34 54C45 56 55 60 62 67V96C53 88 41 85 25 87C24 77 25 68 27 59Z' fill='%23FAF4EA' stroke='%230B182C' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M101 59C101 55 98 53 94 54C83 56 73 60 66 67V96C75 88 87 85 103 87C104 77 103 68 101 59Z' fill='%23FAF4EA' stroke='%230B182C' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M34 65Q45 66 54 71M33 75Q44 76 54 81M94 65Q83 66 74 71M95 75Q84 76 74 81' stroke='%230B182C' stroke-width='3.2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230B182C'/%3E%3Cpath d='M64 16V25M47 22L53 28M81 22L75 28' stroke='%235FE3B3' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='64' cy='38' r='9.5' fill='%23F47D4B'/%3E%3Cpath d='M41 58C47 49 55 50 64 53.5C73 50 81 49 87 58L64 69Z' fill='%2345C897'/%3E%3Cpath d='M20 65C20 61 24 60 29 61L64 73L99 61C104 60 108 61 108 65L111 91C111 94 108 95 104 94C89 91 74 93 64 102C54 93 39 91 24 94C20 95 17 94 17 91Z' fill='%23163B68'/%3E%3Cpath d='M82 82H92V108L87 103L82 108Z' fill='%2345C897'/%3E%3Cpath d='M27 59C27 55 30 53 34 54C45 56 55 60 62 67V96C53 88 41 85 25 87C24 77 25 68 27 59Z' fill='%23FAF4EA' stroke='%230B182C' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M101 59C101 55 98 53 94 54C83 56 73 60 66 67V96C75 88 87 85 103 87C104 77 103 68 101 59Z' fill='%23FAF4EA' stroke='%230B182C' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M34 65Q45 66 54 71M33 75Q44 76 54 81M94 65Q83 66 74 71M95 75Q84 76 74 81' stroke='%230B182C' stroke-width='3.2' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
   <link rel="manifest" href="./manifest.json" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      /* تم ۱ (پیش‌فرض): لیکویید گلس */
-      --bg-base: #070b16;
-      --surface: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.04) 55%, rgba(255, 255, 255, 0.09) 100%);
-      --surface-elevated: rgba(255, 255, 255, 0.08);
-      --surface-hover: rgba(255, 255, 255, 0.14);
-      --surface-modal: rgba(14, 21, 38, 0.88);
-      --border: rgba(255, 255, 255, 0.22);
-      --border-strong: rgba(255, 255, 255, 0.36);
-      --glass-highlight: inset 0 1.5px 1px rgba(255, 255, 255, 0.42), inset 0 -1px 1px rgba(255, 255, 255, 0.08);
-      --text-primary: #f7f9fc;
-      --text-secondary: rgba(232, 238, 248, 0.78);
-      --text-muted: rgba(210, 220, 235, 0.52);
-      --accent: #5fe3b3;
-      --accent-soft: rgba(95, 227, 179, 0.18);
-      --accent-warm: #ff8a5c;
-      --accent-warm-soft: rgba(255, 138, 92, 0.2);
-      --heat-0: rgba(255, 255, 255, 0.09);
-      --heat-1: rgba(95, 227, 179, 0.28);
-      --heat-2: rgba(95, 227, 179, 0.48);
-      --heat-3: rgba(95, 227, 179, 0.72);
-      --heat-4: #5fe3b3;
-      --shadow-card: 0 18px 45px rgba(0, 0, 0, 0.38);
-      --blur-amount: blur(28px) saturate(185%);
-      --radius-lg: 26px;
-      --radius-md: 17px;
-      --radius-sm: 12px;
+      --bg-base: #0e1117;
+      --surface: #161b24;
+      --surface-elevated: #1e2532;
+      --surface-hover: #262f40;
+      --border: #2c3545;
+      --border-strong: #3d485d;
+      --text-primary: #f4f1ea;
+      --text-secondary: #a7b0c0;
+      --text-muted: #6c7689;
+      --accent: #4ec898;
+      --accent-soft: rgba(78, 200, 152, 0.14);
+      --accent-warm: #f07d51;
+      --accent-warm-soft: rgba(240, 125, 81, 0.15);
+      --heat-0: #222936;
+      --heat-1: #1e4b3c;
+      --heat-2: #2b755b;
+      --heat-3: #3ba37d;
+      --heat-4: #4ec898;
+      --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.25);
+      --radius-lg: 22px;
+      --radius-md: 15px;
+      --radius-sm: 10px;
       --logo-bg: #0b182c;
       --logo-cover: #163b68;
       --logo-page: #faf4ea;
       --logo-ink: #0b182c;
     }
 
-    [data-theme="studio"] {
-      --bg-base: #0c0e12;
-      --surface: rgba(23, 26, 33, 0.82);
-      --surface-elevated: rgba(33, 37, 47, 0.92);
-      --surface-hover: rgba(45, 50, 63, 0.94);
-      --surface-modal: rgba(26, 29, 38, 0.96);
-      --border: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.17);
-      --glass-highlight: none;
-      --text-primary: #f4f1ea;
-      --text-secondary: #a7abb6;
-      --text-muted: #6c7280;
-      --accent: #56c296;
-      --accent-soft: rgba(86, 194, 150, 0.15);
-      --accent-warm: #ef7c52;
-      --accent-warm-soft: rgba(239, 124, 82, 0.16);
-      --heat-0: rgba(255, 255, 255, 0.05);
-      --heat-1: #1e4638;
-      --heat-2: #2c6e56;
-      --heat-3: #3e9977;
-      --heat-4: #56c296;
-      --shadow-card: 0 12px 40px rgba(0, 0, 0, 0.35);
-      --blur-amount: blur(18px);
-    }
-
     [data-theme="paper"] {
       --bg-base: #f2ece1;
-      --surface: rgba(255, 252, 245, 0.9);
-      --surface-elevated: #ffffff;
-      --surface-hover: #f7f1e5;
-      --surface-modal: #fffdf8;
-      --border: rgba(45, 38, 28, 0.11);
-      --border-strong: rgba(45, 38, 28, 0.22);
-      --glass-highlight: none;
+      --surface: #fffdf8;
+      --surface-elevated: #f7f2e8;
+      --surface-hover: #efe7d9;
+      --border: #dfd6c6;
+      --border-strong: #c8bca8;
       --text-primary: #1f1c18;
       --text-secondary: #635b50;
       --text-muted: #988e80;
       --accent: #2f6f54;
       --accent-soft: rgba(47, 111, 84, 0.12);
       --accent-warm: #cc5a35;
-      --accent-warm-soft: rgba(204, 90, 53, 0.13);
+      --accent-warm-soft: rgba(204, 90, 53, 0.12);
       --heat-0: #e6dfd2;
       --heat-1: #b5d1c3;
       --heat-2: #7db097;
       --heat-3: #488c6c;
       --heat-4: #286147;
-      --shadow-card: 0 10px 30px rgba(35, 30, 22, 0.06);
-      --blur-amount: blur(12px);
+      --shadow-card: 0 6px 20px rgba(35, 30, 22, 0.06);
       --logo-bg: #faf6f0;
       --logo-cover: #0f2138;
       --logo-page: #ffffff;
@@ -107,718 +73,132 @@
 
     [data-theme="forest"] {
       --bg-base: #0b1613;
-      --surface: rgba(16, 31, 26, 0.84);
-      --surface-elevated: rgba(23, 44, 37, 0.92);
-      --surface-hover: rgba(31, 58, 49, 0.96);
-      --surface-modal: rgba(17, 34, 28, 0.96);
-      --border: rgba(154, 214, 184, 0.11);
-      --border-strong: rgba(154, 214, 184, 0.24);
-      --glass-highlight: none;
+      --surface: #12211c;
+      --surface-elevated: #192d26;
+      --surface-hover: #223b32;
+      --border: #264238;
+      --border-strong: #375c4e;
       --text-primary: #eaf5ef;
       --text-secondary: #98b8a8;
       --text-muted: #5c7c6d;
       --accent: #6cd4a2;
-      --accent-soft: rgba(108, 212, 162, 0.16);
+      --accent-soft: rgba(108, 212, 162, 0.15);
       --accent-warm: #e5a952;
-      --accent-warm-soft: rgba(229, 169, 82, 0.16);
-      --heat-0: rgba(255, 255, 255, 0.06);
-      --heat-1: #1d4a3a;
+      --accent-warm-soft: rgba(229, 169, 82, 0.15);
+      --heat-0: #1b2f28;
+      --heat-1: #1f4f3e;
       --heat-2: #2e735a;
       --heat-3: #45a17f;
       --heat-4: #6cd4a2;
-      --shadow-card: 0 14px 40px rgba(0, 0, 0, 0.4);
-      --blur-amount: blur(16px);
+      --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.3);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html { scroll-behavior: smooth; }
-
     body {
-      font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+      font-family: 'Vazirmatn', Tahoma, system-ui, sans-serif;
       background-color: var(--bg-base);
       color: var(--text-primary);
       line-height: 1.65;
-      transition: background-color 0.4s ease, color 0.3s ease;
       overflow-x: hidden;
       min-height: 100vh;
-      position: relative;
     }
 
-    .liquid-bg {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      overflow: hidden;
-      pointer-events: none;
-      opacity: 0.28;
-      transition: opacity 0.5s ease;
-    }
+    .app-shell { width: 100%; min-height: 100vh; padding: 18px 24px 36px; display: flex; flex-direction: column; gap: 18px; }
+    .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .brand-greet { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .brand-logo { display: flex; align-items: center; gap: 10px; font-size: 1.35rem; font-weight: 900; }
+    .brand-svg-wrap { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: var(--logo-bg); border: 1px solid var(--border-strong); }
+    .date-pill { background: var(--surface); border: 1px solid var(--border); padding: 7px 14px; border-radius: 99px; font-size: 0.88rem; font-weight: 500; color: var(--text-secondary); display: inline-flex; align-items: center; gap: 6px; }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
-    [data-theme="liquid"] .liquid-bg { opacity: 1; }
-    [data-theme="paper"] .liquid-bg { opacity: 0.22; }
+    .btn-chip { background: var(--surface); border: 1px solid var(--border); color: var(--text-secondary); border-radius: var(--radius-sm); padding: 9px 13px; font-family: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; transition: background 0.15s, border-color 0.15s; }
+    .btn-chip:hover { background: var(--surface-hover); color: var(--text-primary); border-color: var(--border-strong); }
+    .btn-chip.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+    .btn-chip.focus-trigger { background: var(--accent-warm-soft); color: var(--accent-warm); border-color: var(--accent-warm); }
 
-    .liquid-blob {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(75px);
-      will-change: transform;
-    }
+    .workspace-grid { display: grid; grid-template-columns: 1.15fr 1.1fr 0.95fr; gap: 18px; align-items: stretch; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow-card); display: flex; flex-direction: column; }
+    .card-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+    .card-title { font-size: 1.08rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+    .badge { font-size: 0.78rem; font-weight: 700; padding: 3px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); font-variant-numeric: tabular-nums; }
 
-    .blob-1 {
-      width: 52vmax;
-      height: 52vmax;
-      top: -15%;
-      right: -10%;
-      background: radial-gradient(circle, rgba(36, 198, 164, 0.48), rgba(19, 106, 138, 0.18), transparent 70%);
-      animation: floatBlob1 20s ease-in-out infinite alternate;
-    }
+    .tasks-scroll-area { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; max-height: 540px; }
+    .task-item { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .task-item.is-focus-target { border-color: var(--accent-warm); background: var(--accent-warm-soft); }
+    .task-item.completed { opacity: 0.6; background: transparent; border-style: dashed; }
 
-    .blob-2 {
-      width: 48vmax;
-      height: 48vmax;
-      bottom: -18%;
-      left: -12%;
-      background: radial-gradient(circle, rgba(255, 118, 76, 0.42), rgba(142, 45, 126, 0.22), transparent 70%);
-      animation: floatBlob2 24s ease-in-out infinite alternate;
-    }
-
-    .blob-3 {
-      width: 38vmax;
-      height: 38vmax;
-      top: 32%;
-      left: 34%;
-      background: radial-gradient(circle, rgba(58, 134, 255, 0.34), rgba(95, 227, 179, 0.14), transparent 70%);
-      animation: floatBlob3 18s ease-in-out infinite alternate;
-    }
-
-    @keyframes floatBlob1 {
-      0% { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(-12%, 14%, 0) scale(1.12); }
-    }
-    @keyframes floatBlob2 {
-      0% { transform: translate3d(0, 0, 0) scale(1); }
-      100% { transform: translate3d(14%, -12%, 0) scale(1.15); }
-    }
-    @keyframes floatBlob3 {
-      0% { transform: translate3d(0, 0, 0) scale(0.95); }
-      100% { transform: translate3d(-10%, -14%, 0) scale(1.1); }
-    }
-
-    .app-shell {
-      width: 100%;
-      min-height: 100vh;
-      padding: 20px 26px 36px;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .brand-greet {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .brand-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.38rem;
-      font-weight: 900;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-svg-wrap {
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      border-radius: 13px;
-      background: var(--logo-bg);
-      border: 1px solid var(--border-strong);
-      box-shadow: var(--glass-highlight), 0 6px 18px rgba(0, 0, 0, 0.25);
-      overflow: hidden;
-    }
-
-    .date-pill {
-      background: var(--surface);
-      backdrop-filter: var(--blur-amount);
-      -webkit-backdrop-filter: var(--blur-amount);
-      border: 1px solid var(--border);
-      box-shadow: var(--glass-highlight);
-      padding: 7px 14px;
-      border-radius: 99px;
-      font-size: 0.88rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .top-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .btn-chip {
-      background: var(--surface);
-      backdrop-filter: var(--blur-amount);
-      -webkit-backdrop-filter: var(--blur-amount);
-      border: 1px solid var(--border);
-      box-shadow: var(--glass-highlight);
-      color: var(--text-secondary);
-      border-radius: var(--radius-sm);
-      padding: 9px 13px;
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-      text-decoration: none;
-    }
-
-    .btn-chip:hover {
-      background: var(--surface-hover);
-      color: var(--text-primary);
-      border-color: var(--border-strong);
-      transform: translateY(-1px);
-    }
-
-    .btn-chip.active {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-
-    .btn-chip.focus-trigger {
-      background: var(--accent-warm-soft);
-      color: var(--accent-warm);
-      border-color: rgba(255, 138, 92, 0.45);
-    }
-
-    .workspace-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 1.1fr 0.95fr;
-      gap: 20px;
-      align-items: stretch;
-    }
-
-    .card {
-      background: var(--surface);
-      backdrop-filter: var(--blur-amount);
-      -webkit-backdrop-filter: var(--blur-amount);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 22px;
-      box-shadow: var(--shadow-card), var(--glass-highlight);
-      display: flex;
-      flex-direction: column;
-      transition: all 0.3s ease;
-    }
-
-    .card-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
-    }
-
-    .card-title {
-      font-size: 1.1rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
-
-    .badge {
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 99px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-variant-numeric: tabular-nums;
-      border: 1px solid rgba(95, 227, 179, 0.25);
-    }
-
-    .tasks-scroll-area {
-      flex: 1;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      max-height: 540px;
-    }
-
-    .task-item {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 12px 14px;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
-      border-radius: var(--radius-md);
-      transition: all 0.2s ease;
-    }
-
-    .task-item.is-focus-target {
-      border-color: var(--accent-warm);
-      background: var(--accent-warm-soft);
-      box-shadow: 0 0 0 1px var(--accent-warm), inset 0 1px 0 rgba(255, 255, 255, 0.22);
-    }
-
-    .task-item.completed {
-      opacity: 0.6;
-      background: transparent;
-      border-style: dashed;
-    }
-
-    .check-btn {
-      width: 26px;
-      height: 26px;
-      min-width: 26px;
-      border-radius: 8px;
-      border: 2px solid var(--border-strong);
-      background: transparent;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      color: #fff;
-      transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-
-    .task-item.completed .check-btn {
-      background: var(--accent);
-      border-color: var(--accent);
-    }
-
-    .check-btn svg {
-      width: 15px;
-      height: 15px;
-      opacity: 0;
-      transform: scale(0.4);
-      transition: all 0.2s ease;
-    }
-
-    .task-item.completed .check-btn svg { opacity: 1; transform: scale(1); }
+    .check-btn { width: 26px; height: 26px; min-width: 26px; border-radius: 8px; border: 2px solid var(--border-strong); background: transparent; cursor: pointer; display: grid; place-items: center; color: #fff; }
+    .task-item.completed .check-btn { background: var(--accent); border-color: var(--accent); }
+    .check-btn svg { width: 15px; height: 15px; opacity: 0; }
+    .task-item.completed .check-btn svg { opacity: 1; }
 
     .task-body { flex: 1; min-width: 0; }
-
-    .task-text {
-      position: relative;
-      display: inline-block;
-      max-width: 100%;
-      font-size: 0.98rem;
-      font-weight: 600;
-      word-break: break-word;
-    }
-
-    .task-text::after {
-      content: "";
-      position: absolute;
-      right: 0;
-      top: 52%;
-      width: 100%;
-      height: 2.5px;
-      background: var(--accent);
-      border-radius: 2px;
-      transform: scaleX(0);
-      transform-origin: right center;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
+    .task-text { position: relative; display: inline-block; max-width: 100%; font-size: 0.96rem; font-weight: 600; word-break: break-word; }
+    .task-text::after { content: ""; position: absolute; right: 0; top: 52%; width: 100%; height: 2.5px; background: var(--accent); border-radius: 2px; transform: scaleX(0); transform-origin: right center; transition: transform 0.3s ease; }
     .task-item.completed .task-text { color: var(--text-muted); }
     .task-item.completed .task-text::after { transform: scaleX(1); }
-
-    .task-focus-tag {
-      display: block;
-      font-size: 0.75rem;
-      color: var(--accent-warm);
-      font-weight: 700;
-      margin-top: 1px;
-    }
+    .task-focus-tag { display: block; font-size: 0.74rem; color: var(--accent-warm); font-weight: 700; margin-top: 2px; }
 
     .task-actions { display: flex; align-items: center; gap: 4px; }
-
-    .mini-btn {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text-secondary);
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      font-size: 0.95rem;
-      transition: all 0.15s ease;
-    }
-
+    .mini-btn { width: 34px; height: 34px; border-radius: 9px; border: none; background: transparent; color: var(--text-secondary); cursor: pointer; display: grid; place-items: center; font-size: 0.95rem; }
     .mini-btn:hover { background: var(--surface-hover); color: var(--text-primary); }
     .mini-btn.focus-btn.active { background: var(--accent-warm); color: #fff; }
-    .mini-btn.del-btn:hover { background: rgba(235, 87, 87, 0.18); color: #ff7b7b; }
+    .mini-btn.del-btn:hover { background: rgba(235,87,87,0.18); color: #ff7b7b; }
 
     .add-task-form { display: flex; gap: 8px; margin-top: 14px; }
-
-    .task-input {
-      flex: 1;
-      min-width: 0;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 13px 14px;
-      font-family: inherit;
-      font-size: 0.96rem;
-      color: var(--text-primary);
-      outline: none;
-    }
-
+    .task-input { flex: 1; min-width: 0; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px 14px; font-family: inherit; font-size: 0.95rem; color: var(--text-primary); outline: none; }
     .task-input::placeholder { color: var(--text-muted); }
-    .task-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-
-    .primary-btn {
-      background: linear-gradient(135deg, var(--accent), #3fb58b);
-      color: #071913;
-      border: none;
-      border-radius: var(--radius-md);
-      padding: 0 18px;
-      font-family: inherit;
-      font-size: 0.94rem;
-      font-weight: 800;
-      cursor: pointer;
-      white-space: nowrap;
-      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.45), 0 6px 18px rgba(95, 227, 179, 0.22);
-      transition: all 0.16s ease;
-    }
-
+    .task-input:focus { border-color: var(--accent); }
+    .primary-btn { background: var(--accent); color: #091c14; border: none; border-radius: var(--radius-md); padding: 0 18px; font-family: inherit; font-size: 0.94rem; font-weight: 800; cursor: pointer; white-space: nowrap; }
     [data-theme="paper"] .primary-btn { color: #fff; }
 
-    .tasks-footer-tools {
-      margin-top: 14px;
-      padding-top: 12px;
-      border-top: 1px dashed var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .text-btn {
-      background: none;
-      border: none;
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      cursor: pointer;
-      padding: 6px 9px;
-      border-radius: 8px;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
+    .tasks-footer-tools { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border); display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .text-btn { background: none; border: none; font-family: inherit; font-size: 0.84rem; font-weight: 600; color: var(--text-secondary); cursor: pointer; padding: 6px 8px; border-radius: 8px; display: inline-flex; align-items: center; gap: 6px; }
     .text-btn:hover { background: var(--surface-hover); color: var(--text-primary); }
-
-    .backlog-drawer {
-      display: none;
-      flex-direction: column;
-      gap: 8px;
-      margin-top: 10px;
-      max-height: 170px;
-      overflow-y: auto;
-    }
-
+    .backlog-drawer { display: none; flex-direction: column; gap: 8px; margin-top: 10px; max-height: 170px; overflow-y: auto; }
     .backlog-drawer.open { display: flex; }
+    .backlog-item { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: 0.9rem; gap: 8px; }
 
-    .backlog-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 12px;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      font-size: 0.9rem;
-      gap: 8px;
-    }
-
-    .timer-card {
-      align-items: center;
-      justify-content: space-between;
-      text-align: center;
-    }
-
-    .timer-presets {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      width: 100%;
-      background: var(--surface-elevated);
-      padding: 6px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border);
-    }
-
-    .preset-btn {
-      border: none;
-      background: transparent;
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 700;
-      color: var(--text-secondary);
-      padding: 9px 4px;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .preset-btn.active {
-      background: var(--surface-hover);
-      color: var(--text-primary);
-      border: 1px solid var(--border-strong);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
-    }
-
+    .timer-card { align-items: center; justify-content: space-between; text-align: center; }
+    .timer-presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; width: 100%; background: var(--surface-elevated); padding: 6px; border-radius: var(--radius-md); border: 1px solid var(--border); }
+    .preset-btn { border: none; background: transparent; font-family: inherit; font-size: 0.82rem; font-weight: 700; color: var(--text-secondary); padding: 9px 4px; border-radius: 10px; cursor: pointer; }
+    .preset-btn.active { background: var(--surface-hover); color: var(--text-primary); border: 1px solid var(--border-strong); }
     .preset-btn.highlight-part.active { color: var(--accent-warm); border-color: var(--accent-warm); }
 
-    .timer-ring-wrap {
-      position: relative;
-      width: 264px;
-      height: 264px;
-      margin: 14px auto;
-      display: grid;
-      place-items: center;
-    }
-
-    .timer-svg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      transform: rotate(-90deg);
-    }
-
+    .timer-ring-wrap { position: relative; width: 256px; height: 256px; margin: 12px auto; display: grid; place-items: center; }
+    .timer-svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
     .timer-track { fill: none; stroke: var(--heat-0); stroke-width: 9; }
+    .timer-progress { fill: none; stroke: var(--accent-warm); stroke-width: 9; stroke-linecap: round; transition: stroke-dashoffset 0.7s linear; }
+    .timer-inner { z-index: 1; display: flex; flex-direction: column; align-items: center; padding: 0 18px; }
+    .timer-digits { font-size: 4rem; font-weight: 900; font-variant-numeric: tabular-nums; line-height: 1.05; }
+    .timer-task-label { margin-top: 8px; font-size: 0.86rem; font-weight: 600; color: var(--text-secondary); max-width: 190px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-    .timer-progress {
-      fill: none;
-      stroke: var(--accent-warm);
-      stroke-width: 9;
-      stroke-linecap: round;
-      filter: drop-shadow(0 0 12px rgba(255, 138, 92, 0.45));
-      transition: stroke-dashoffset 0.7s linear;
-    }
-
-    .timer-inner {
-      z-index: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 0 18px;
-    }
-
-    .timer-digits {
-      font-size: 4.1rem;
-      font-weight: 900;
-      letter-spacing: -0.02em;
-      font-variant-numeric: tabular-nums;
-      line-height: 1.05;
-    }
-
-    .timer-task-label {
-      margin-top: 8px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      max-width: 195px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .timer-tweak-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px; }
-
-    .tweak-btn {
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 6px 14px;
-      border-radius: 99px;
-      cursor: pointer;
-    }
-
+    .timer-tweak-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+    .tweak-btn { background: var(--surface-elevated); border: 1px solid var(--border); color: var(--text-secondary); font-family: inherit; font-size: 0.8rem; font-weight: 700; padding: 6px 12px; border-radius: 99px; cursor: pointer; }
+    .tweak-btn:hover { color: var(--text-primary); border-color: var(--border-strong); }
     .timer-controls { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; }
-
-    .play-btn {
-      flex: 1;
-      max-width: 240px;
-      background: linear-gradient(135deg, var(--accent-warm), #e25f38);
-      color: #fff;
-      border: none;
-      border-radius: var(--radius-md);
-      padding: 15px 24px;
-      font-family: inherit;
-      font-size: 1.05rem;
-      font-weight: 800;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.42), 0 10px 26px rgba(239, 124, 82, 0.34);
-      transition: all 0.18s ease;
-    }
-
-    .play-btn.running {
-      background: linear-gradient(135deg, var(--accent), #36b388);
-      color: #071912;
-      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.42), 0 10px 26px rgba(95, 227, 179, 0.28);
-    }
-
+    .play-btn { flex: 1; max-width: 240px; background: var(--accent-warm); color: #fff; border: none; border-radius: var(--radius-md); padding: 14px 22px; font-family: inherit; font-size: 1.04rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+    .play-btn.running { background: var(--accent); color: #071912; }
     [data-theme="paper"] .play-btn.running { color: #fff; }
+    .reset-btn { width: 50px; height: 50px; border-radius: var(--radius-md); background: var(--surface-elevated); border: 1px solid var(--border); color: var(--text-secondary); font-size: 1.25rem; cursor: pointer; display: grid; place-items: center; }
 
-    .reset-btn {
-      width: 52px;
-      height: 52px;
-      border-radius: var(--radius-md);
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      font-size: 1.25rem;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-    }
-
-    .side-stack { display: flex; flex-direction: column; gap: 20px; }
+    .side-stack { display: flex; flex-direction: column; gap: 18px; }
     .mixer-list { display: flex; flex-direction: column; gap: 8px; }
-
-    .mixer-channel {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 9px 12px;
-      min-height: 46px;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
-      border-radius: var(--radius-md);
-      transition: all 0.2s ease;
-    }
-
-    .mixer-channel.active {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26);
-    }
-
-    .channel-toggle {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      background: none;
-      border: none;
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 0.87rem;
-      font-weight: 700;
-      cursor: pointer;
-      min-width: 136px;
-      text-align: right;
-    }
-
-    .channel-icon { font-size: 1.15rem; }
-
-    .channel-slider {
-      flex: 1;
-      min-width: 0;
-      accent-color: var(--accent);
-      cursor: pointer;
-      height: 6px;
-      opacity: 0.52;
-    }
-
+    .mixer-channel { display: flex; align-items: center; gap: 10px; padding: 9px 12px; min-height: 46px; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-md); }
+    .mixer-channel.active { border-color: var(--accent); background: var(--accent-soft); }
+    .channel-toggle { display: flex; align-items: center; gap: 8px; background: none; border: none; color: var(--text-primary); font-family: inherit; font-size: 0.86rem; font-weight: 700; cursor: pointer; min-width: 136px; text-align: right; }
+    .channel-slider { flex: 1; min-width: 0; accent-color: var(--accent); cursor: pointer; height: 6px; opacity: 0.55; }
     .mixer-channel.active .channel-slider { opacity: 1; }
 
-    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
-
-    .mini-stat-box {
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
-      border-radius: var(--radius-sm);
-      padding: 10px 6px;
-      text-align: center;
-    }
-
-    .mini-stat-box .val {
-      display: block;
-      font-size: 1.1rem;
-      font-weight: 800;
-      color: var(--accent);
-      font-variant-numeric: tabular-nums;
-    }
-
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+    .mini-stat-box { background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 6px; text-align: center; }
+    .mini-stat-box .val { display: block; font-size: 1.08rem; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
     .mini-stat-box .lbl { font-size: 0.74rem; color: var(--text-secondary); }
     .heatmap-scroll { overflow-x: auto; padding-bottom: 4px; }
-
-    .heatmap-wrapper {
-      display: flex;
-      align-items: flex-start;
-      gap: 7px;
-      direction: ltr;
-      width: fit-content;
-      margin: 0 auto;
-    }
-
-    .heatmap-weekdays {
-      display: grid;
-      grid-template-rows: repeat(7, 13px);
-      gap: 4px;
-      font-size: 0.65rem;
-      color: var(--text-muted);
-      direction: rtl;
-      line-height: 13px;
-    }
-
-    .heatmap-grid {
-      display: grid;
-      grid-template-rows: repeat(7, 13px);
-      grid-auto-flow: column;
-      gap: 4px;
-    }
-
+    .heatmap-wrapper { display: flex; align-items: flex-start; gap: 7px; direction: ltr; width: fit-content; margin: 0 auto; }
+    .heatmap-weekdays { display: grid; grid-template-rows: repeat(7, 13px); gap: 4px; font-size: 0.65rem; color: var(--text-muted); direction: rtl; line-height: 13px; }
+    .heatmap-grid { display: grid; grid-template-rows: repeat(7, 13px); grid-auto-flow: column; gap: 4px; }
     .heat-cell { width: 13px; height: 13px; border-radius: 3px; background: var(--heat-0); cursor: pointer; }
     .heat-cell[data-level="1"] { background: var(--heat-1); }
     .heat-cell[data-level="2"] { background: var(--heat-2); }
@@ -826,255 +206,47 @@
     .heat-cell[data-level="4"] { background: var(--heat-4); }
     .heat-cell.is-today { outline: 1.5px solid var(--accent-warm); }
 
-    .study-guide-card { margin-top: 4px; }
     .guide-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
-
-    .guide-tab {
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 7px 14px;
-      border-radius: 99px;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
+    .guide-tab { background: var(--surface-elevated); border: 1px solid var(--border); color: var(--text-secondary); font-family: inherit; font-size: 0.84rem; font-weight: 700; padding: 7px 14px; border-radius: 99px; cursor: pointer; }
     .guide-tab.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+    .study-tips-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 14px; }
+    .tip-card { background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .tip-cat-badge { font-size: 0.74rem; font-weight: 700; color: var(--accent-warm); background: var(--accent-warm-soft); width: fit-content; padding: 2px 10px; border-radius: 99px; }
+    .tip-title { font-size: 0.98rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+    .tip-desc { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.75; }
 
-    .study-tips-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 14px;
-      margin-top: 16px;
-    }
-
-    .tip-card {
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .tip-card:hover { transform: translateY(-2px); border-color: var(--border-strong); }
-
-    .tip-cat-badge {
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--accent-warm);
-      background: var(--accent-warm-soft);
-      width: fit-content;
-      padding: 2px 10px;
-      border-radius: 99px;
-    }
-
-    .tip-title { font-size: 1rem; font-weight: 800; color: var(--text-primary); display: flex; align-items: center; gap: 8px; }
-    .tip-desc { font-size: 0.89rem; color: var(--text-secondary); line-height: 1.75; }
-
-    .deep-focus-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 250;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 16px;
-      user-select: none;
-    }
-
+    /* تمرکز عمیق تمام‌صفحه */
+    .deep-focus-overlay { display: none; position: fixed; inset: 0; z-index: 250; background: var(--bg-base); flex-direction: column; align-items: center; justify-content: center; padding: 24px 16px; user-select: none; }
     body.focus-mode { overflow: hidden; }
     body.focus-mode .app-shell { display: none; }
-    body.focus-mode .deep-focus-overlay { display: flex; animation: focusFadeIn 0.35s ease; }
-
-    @keyframes focusFadeIn {
-      from { opacity: 0; transform: scale(0.98); }
-      to { opacity: 1; transform: scale(1); }
-    }
-
-    .focus-top-task {
-      font-size: clamp(0.9rem, 2.5vw, 1.15rem);
-      font-weight: 600;
-      color: var(--text-secondary);
-      background: var(--surface);
-      backdrop-filter: var(--blur-amount);
-      border: 1px solid var(--border);
-      box-shadow: var(--glass-highlight);
-      padding: 8px 20px;
-      border-radius: 99px;
-      margin-bottom: clamp(20px, 5vh, 44px);
-      max-width: 90vw;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .focus-clock-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: clamp(10px, 3vw, 28px);
-      direction: ltr;
-      width: 100%;
-      max-width: 820px;
-    }
-
-    .focus-unit-card {
-      background: var(--surface);
-      backdrop-filter: var(--blur-amount);
-      -webkit-backdrop-filter: var(--blur-amount);
-      border: 1px solid var(--border-strong);
-      border-radius: clamp(22px, 4vw, 36px);
-      padding: clamp(18px, 4vw, 42px) clamp(20px, 5vw, 56px);
-      min-width: clamp(128px, 34vw, 310px);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42), var(--glass-highlight);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .focus-unit-card::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 50%;
-      height: 1px;
-      background: var(--border);
-      opacity: 0.45;
-    }
-
-    .focus-big-num {
-      font-size: clamp(4.2rem, 18vw, 10.5rem);
-      font-weight: 900;
-      line-height: 1;
-      font-variant-numeric: tabular-nums;
-      color: var(--text-primary);
-      letter-spacing: -0.03em;
-      z-index: 1;
-    }
-
+    body.focus-mode .deep-focus-overlay { display: flex; }
+    .focus-top-task { font-size: clamp(0.9rem, 2.5vw, 1.15rem); font-weight: 600; color: var(--text-secondary); background: var(--surface); border: 1px solid var(--border); padding: 8px 20px; border-radius: 99px; margin-bottom: clamp(20px, 5vh, 44px); max-width: 90vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .focus-clock-row { display: flex; align-items: center; justify-content: center; gap: clamp(10px, 3vw, 28px); direction: ltr; width: 100%; max-width: 820px; }
+    .focus-unit-card { background: var(--surface); border: 1px solid var(--border-strong); border-radius: clamp(20px, 4vw, 34px); padding: clamp(18px, 4vw, 40px) clamp(20px, 5vw, 54px); min-width: clamp(128px, 34vw, 300px); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
+    .focus-unit-card::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--border); opacity: 0.5; }
+    .focus-big-num { font-size: clamp(4.2rem, 18vw, 10rem); font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; color: var(--text-primary); z-index: 1; }
     .focus-unit-card.seconds-card .focus-big-num { color: var(--accent-warm); }
-    .focus-unit-label { margin-top: clamp(8px, 1.5vh, 14px); font-size: clamp(0.78rem, 2vw, 1rem); font-weight: 700; color: var(--text-muted); z-index: 1; }
-
-    .focus-colon {
-      font-size: clamp(3rem, 11vw, 7rem);
-      font-weight: 900;
-      color: var(--text-muted);
-      line-height: 1;
-      padding-bottom: 24px;
-      animation: colonPulse 1s infinite ease-in-out;
-    }
-
+    .focus-unit-label { margin-top: 10px; font-size: clamp(0.78rem, 2vw, 1rem); font-weight: 700; color: var(--text-muted); z-index: 1; }
+    .focus-colon { font-size: clamp(3rem, 11vw, 7rem); font-weight: 900; color: var(--text-muted); line-height: 1; padding-bottom: 24px; animation: cp 1s infinite ease-in-out; }
     .focus-colon.paused { animation: none; opacity: 0.35; }
-
-    @keyframes colonPulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.25; } }
-
-    .focus-bottom-controls { margin-top: clamp(24px, 6vh, 48px); display: flex; align-items: center; gap: 14px; opacity: 0.85; }
-
-    .focus-ctrl-btn {
-      background: var(--surface);
-      backdrop-filter: var(--blur-amount);
-      border: 1px solid var(--border-strong);
-      box-shadow: var(--glass-highlight);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 0.95rem;
-      font-weight: 700;
-      padding: 12px 24px;
-      border-radius: 99px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .focus-ctrl-btn.primary {
-      background: linear-gradient(135deg, var(--accent-warm), #e25f38);
-      border-color: transparent;
-      color: #fff;
-    }
-
+    @keyframes cp { 0%,100% { opacity: 0.9; } 50% { opacity: 0.25; } }
+    .focus-bottom-controls { margin-top: clamp(24px, 6vh, 46px); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .focus-ctrl-btn { background: var(--surface); border: 1px solid var(--border-strong); color: var(--text-primary); font-family: inherit; font-size: 0.95rem; font-weight: 700; padding: 12px 24px; border-radius: 99px; cursor: pointer; }
+    .focus-ctrl-btn.primary { background: var(--accent-warm); border-color: var(--accent-warm); color: #fff; }
     .focus-progress-bar { position: fixed; bottom: 0; left: 0; right: 0; height: 5px; background: var(--heat-0); direction: ltr; }
-    .focus-progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent-warm), var(--accent)); transition: width 0.7s linear; }
+    .focus-progress-fill { height: 100%; width: 0%; background: var(--accent-warm); transition: width 0.7s linear; }
 
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.65);
-      backdrop-filter: blur(10px);
-      z-index: 300;
-      place-items: center;
-      padding: 16px;
-    }
-
+    /* مودال‌ها */
+    .modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.72); z-index: 300; place-items: center; padding: 16px; }
     .modal-backdrop.open { display: grid; }
+    .modal-box { width: 100%; max-width: 640px; max-height: 86vh; overflow-y: auto; background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 22px; }
+    .alarm-box { max-width: 420px; text-align: center; border-color: var(--accent-warm); }
+    .alarm-bell-anim { font-size: 3.5rem; display: inline-block; animation: ring 0.55s ease-in-out infinite; margin-bottom: 10px; }
+    @keyframes ring { 0%,100% { transform: rotate(0deg); } 25% { transform: rotate(15deg); } 75% { transform: rotate(-15deg); } }
+    .modal-section { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .routine-chip { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 13px; background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-top: 8px; flex-wrap: wrap; }
 
-    .modal-box {
-      width: 100%;
-      max-width: 660px;
-      max-height: 86vh;
-      overflow-y: auto;
-      background: var(--surface-modal);
-      backdrop-filter: var(--blur-amount);
-      border: 1px solid var(--border-strong);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), var(--glass-highlight);
-      border-radius: var(--radius-lg);
-      padding: 22px;
-    }
-
-    .alarm-box { max-width: 440px; text-align: center; border-color: var(--accent-warm); animation: alarmPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
-
-    @keyframes alarmPop { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: scale(1); } }
-
-    .alarm-bell-anim { font-size: 3.6rem; display: inline-block; animation: ringShake 0.55s ease-in-out infinite; margin-bottom: 10px; }
-    @keyframes ringShake { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(15deg); } 75% { transform: rotate(-15deg); } }
-
-    .modal-section { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
-
-    .routine-chip {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 14px;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      margin-top: 8px;
-      flex-wrap: wrap;
-    }
-
-    .toast {
-      position: fixed;
-      top: 20px;
-      left: 50%;
-      transform: translateX(-50%) translateY(-90px);
-      background: var(--text-primary);
-      color: var(--bg-base);
-      padding: 11px 22px;
-      border-radius: 99px;
-      font-size: 0.9rem;
-      font-weight: 700;
-      z-index: 400;
-      opacity: 0;
-      transition: all 0.3s ease;
-      pointer-events: none;
-      text-align: center;
-      max-width: 90vw;
-    }
-
+    .toast { position: fixed; top: 20px; left: 50%; transform: translateX(-50%) translateY(-90px); background: var(--text-primary); color: var(--bg-base); padding: 10px 20px; border-radius: 99px; font-size: 0.9rem; font-weight: 700; z-index: 400; opacity: 0; transition: all 0.25s; pointer-events: none; max-width: 90vw; text-align: center; }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     @media (max-width: 1120px) {
@@ -1082,84 +254,65 @@
       .side-stack { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
       .tasks-scroll-area { max-height: none; }
     }
-
     @media (max-width: 760px) {
-      .app-shell { padding: 14px 12px 32px; gap: 14px; }
-      .card { padding: 18px 16px; border-radius: 22px; }
+      .app-shell { padding: 12px 12px 28px; gap: 14px; }
+      .card { padding: 16px; border-radius: 18px; }
       .workspace-grid, .side-stack { grid-template-columns: 1fr; gap: 14px; }
       .top-actions { width: 100%; }
-      .top-actions .btn-chip { flex: 1 1 auto; font-size: 0.81rem; padding: 9px 10px; }
-      .timer-ring-wrap { width: 226px; height: 226px; }
-      .timer-digits { font-size: 3.5rem; }
+      .top-actions .btn-chip { flex: 1 1 auto; font-size: 0.8rem; padding: 9px 10px; }
+      .timer-ring-wrap { width: 220px; height: 220px; }
+      .timer-digits { font-size: 3.4rem; }
       .study-tips-grid { grid-template-columns: 1fr; }
     }
-
     @media (max-width: 440px) {
       .timer-presets { grid-template-columns: repeat(2, 1fr); }
       .add-task-form { flex-direction: column; }
-      .primary-btn { padding: 13px; }
+      .primary-btn { padding: 12px; }
       .channel-toggle { min-width: 122px; font-size: 0.83rem; }
     }
-
     @media (max-height: 500px) and (orientation: landscape) {
-      .focus-top-task { margin-bottom: 12px; }
-      .focus-unit-card { padding: 14px 32px; min-width: 150px; }
+      .focus-top-task { margin-bottom: 10px; }
+      .focus-unit-card { padding: 12px 28px; min-width: 145px; }
       .focus-big-num { font-size: 22vh; }
-      .focus-bottom-controls { margin-top: 14px; }
+      .focus-bottom-controls { margin-top: 12px; }
     }
   </style>
 </head>
 <body>
 
-  <div class="liquid-bg" aria-hidden="true">
-    <div class="liquid-blob blob-1"></div>
-    <div class="liquid-blob blob-2"></div>
-    <div class="liquid-blob blob-3"></div>
-  </div>
-
   <div class="toast" id="toast">پیام</div>
 
-  <!-- حالت تمرکز عمیق تمام‌صفحه -->
   <div class="deep-focus-overlay" id="deepFocusOverlay">
     <div class="focus-top-task" id="focusTaskBadge">🎯 تمرکز عمیق</div>
-
     <div class="focus-clock-row">
       <div class="focus-unit-card">
         <div class="focus-big-num" id="focusMinutes">۹۰</div>
         <div class="focus-unit-label">دقیقه</div>
       </div>
-
       <div class="focus-colon paused" id="focusColon">:</div>
-
       <div class="focus-unit-card seconds-card">
         <div class="focus-big-num" id="focusSeconds">۰۰</div>
         <div class="focus-unit-label">ثانیه</div>
       </div>
     </div>
-
     <div class="focus-bottom-controls">
-      <button class="focus-ctrl-btn primary" id="focusPlayToggleBtn">▶ ادامه / شروع</button>
-      <button class="focus-ctrl-btn" id="exitFocusBtn">✕ میز کار</button>
+      <button type="button" class="focus-ctrl-btn primary" id="focusPlayToggleBtn">▶ شروع / ادامه</button>
+      <button type="button" class="focus-ctrl-btn" id="exitFocusBtn">✕ میز کار</button>
     </div>
-
-    <div class="focus-progress-bar">
-      <div class="focus-progress-fill" id="focusProgressFill"></div>
-    </div>
+    <div class="focus-progress-bar"><div class="focus-progress-fill" id="focusProgressFill"></div></div>
   </div>
 
-  <!-- میز کار اصلی -->
   <div class="app-shell">
     <header class="top-bar">
       <div class="brand-greet">
         <div class="brand-logo">
-          <div class="brand-svg-wrap" title="هم‌قدم">
-            <!-- لوگوی وکتوری اختصاصی هم‌قدم -->
-            <svg width="34" height="34" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <div class="brand-svg-wrap">
+            <svg width="32" height="32" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M64 16V25M47 22L53 28M81 22L75 28" stroke="#5FE3B3" stroke-width="5.2" stroke-linecap="round"/>
               <circle cx="64" cy="38" r="9.5" fill="#F47D4B"/>
               <path d="M41 58C47 49 55 50 64 53.5C73 50 81 49 87 58L64 69Z" fill="#45C897"/>
               <path d="M20 65C20 61 24 60 29 61L64 73L99 61C104 60 108 61 108 65L111 91C111 94 108 95 104 94C89 91 74 93 64 102C54 93 39 91 24 94C20 95 17 94 17 91Z" fill="var(--logo-cover)"/>
-              <path d="M82 82L92 82L92 108L87 103L82 108Z" fill="#45C897"/>
+              <path d="M82 82H92V108L87 103L82 108Z" fill="#45C897"/>
               <path d="M27 59C27 55 30 53 34 54C45 56 55 60 62 67V96C53 88 41 85 25 87C24 77 25 68 27 59Z" fill="var(--logo-page)" stroke="var(--logo-bg)" stroke-width="3.5" stroke-linejoin="round"/>
               <path d="M101 59C101 55 98 53 94 54C83 56 73 60 66 67V96C75 88 87 85 103 87C104 77 103 68 101 59Z" fill="var(--logo-page)" stroke="var(--logo-bg)" stroke-width="3.5" stroke-linejoin="round"/>
               <path d="M34 65Q45 66 54 71M33 75Q44 76 54 81M94 65Q83 66 74 71M95 75Q84 76 74 81" stroke="var(--logo-ink)" stroke-width="3.2" stroke-linecap="round"/>
@@ -1167,7 +320,7 @@
           </div>
           <span>هم‌قدم</span>
         </div>
-        <div class="date-pill" id="persianDate">در حال بارگذاری...</div>
+        <div class="date-pill" id="persianDate">امروز</div>
         <div class="date-pill" style="color: var(--accent);">
           <span>📚 پارت‌های امروز:</span>
           <strong id="headerPartsCount">۰</strong>
@@ -1176,11 +329,11 @@
 
       <div class="top-actions">
         <a href="#studyGuideSection" class="btn-chip">💡 تکنیک‌ها</a>
-        <button class="btn-chip" id="archiveBtn">🗂️ آرشیو</button>
-        <button class="btn-chip active" id="sfxToggleBtn">🔔 افکت</button>
-        <button class="btn-chip focus-trigger" id="focusModeBtn">🎯 تمرکز عمیق</button>
-        <button class="btn-chip" id="themeCycleBtn">🎨 تم: لیکویید گلس</button>
-        <button class="btn-chip" id="installAppBtn">📲 نصب اپ</button>
+        <button type="button" class="btn-chip" id="archiveBtn">🗂️ آرشیو</button>
+        <button type="button" class="btn-chip active" id="sfxToggleBtn">🔔 افکت</button>
+        <button type="button" class="btn-chip focus-trigger" id="focusModeBtn">🎯 تمرکز عمیق</button>
+        <button type="button" class="btn-chip" id="themeCycleBtn">🎨 تم: استودیو</button>
+        <button type="button" class="btn-chip" id="installAppBtn">📲 نصب اپ</button>
       </div>
     </header>
 
@@ -1191,20 +344,13 @@
             <span>📌 کارهای اصلی امروز</span>
             <span class="badge" id="top3Counter">۰ / ۶</span>
           </div>
-          <button class="text-btn" id="saveRoutineBtn">💾 ذخیره روتین</button>
+          <button type="button" class="text-btn" id="saveRoutineBtn">💾 ذخیره روتین</button>
         </div>
 
         <div class="tasks-scroll-area" id="top3List"></div>
 
         <form class="add-task-form" id="addTaskForm">
-          <input
-            type="text"
-            class="task-input"
-            id="taskInput"
-            placeholder="پارت درسی یا کار مهمت رو بنویس..."
-            maxlength="140"
-            autocomplete="off"
-          />
+          <input type="text" class="task-input" id="taskInput" placeholder="پارت درسی یا کار مهمت رو بنویس..." maxlength="140" autocomplete="off" />
           <button type="submit" class="primary-btn">افزودن</button>
         </form>
 
@@ -1215,16 +361,15 @@
           </button>
           <button type="button" class="text-btn" id="clearDoneBtn">📦 بایگانی انجام‌شده‌ها</button>
         </div>
-
         <div class="backlog-drawer" id="backlogDrawer"></div>
       </section>
 
       <section class="card timer-card">
         <div class="timer-presets">
-          <button class="preset-btn" data-mins="25">۲۵ د</button>
-          <button class="preset-btn" data-mins="50">۵۰ د</button>
-          <button class="preset-btn highlight-part active" data-mins="90">۹۰ د (۱ پارت)</button>
-          <button class="preset-btn" data-mins="15">۱۵ استراحت</button>
+          <button type="button" class="preset-btn" data-mins="25">۲۵ د</button>
+          <button type="button" class="preset-btn" data-mins="50">۵۰ د</button>
+          <button type="button" class="preset-btn highlight-part active" data-mins="90">۹۰ د (۱ پارت)</button>
+          <button type="button" class="preset-btn" data-mins="15">۱۵ استراحت</button>
         </div>
 
         <div class="timer-ring-wrap">
@@ -1239,16 +384,17 @@
         </div>
 
         <div class="timer-tweak-row">
-          <button class="tweak-btn" id="minus5Btn">− ۵ دقیقه</button>
-          <button class="tweak-btn" id="plus5Btn">+ ۵ دقیقه</button>
+          <button type="button" class="tweak-btn" id="minus5Btn">− ۵ دقیقه</button>
+          <button type="button" class="tweak-btn" id="plus5Btn">+ ۵ دقیقه</button>
+          <button type="button" class="tweak-btn" id="testAlarmBtn">🔔 تست آلارم</button>
         </div>
 
         <div class="timer-controls">
-          <button class="play-btn" id="timerToggleBtn">
+          <button type="button" class="play-btn" id="timerToggleBtn">
             <span id="playBtnIcon">▶</span>
             <span id="playBtnText">شروع پارت</span>
           </button>
-          <button class="reset-btn" id="timerResetBtn" title="ریست تایمر">↺</button>
+          <button type="button" class="reset-btn" id="timerResetBtn" title="ریست تایمر">↺</button>
         </div>
       </section>
 
@@ -1256,55 +402,31 @@
         <section class="card">
           <div class="card-header" style="margin-bottom: 12px;">
             <div class="card-title">🎧 میکسر اتمسفر مطالعه</div>
-            <button class="text-btn" id="muteAllBtn" style="font-size: 0.78rem;">قطع همه</button>
+            <button type="button" class="text-btn" id="muteAllBtn" style="font-size: 0.78rem;">قطع همه</button>
           </div>
-
           <div class="mixer-list">
             <div class="mixer-channel" data-sound="rain">
-              <button class="channel-toggle" type="button">
-                <span class="channel-icon">🌧️</span>
-                <span>باران و قطره</span>
-              </button>
+              <button class="channel-toggle" type="button"><span>🌧️</span><span>باران و قطره</span></button>
               <input type="range" class="channel-slider" min="0" max="1" step="0.02" value="0.55" />
             </div>
-
             <div class="mixer-channel" data-sound="fire">
-              <button class="channel-toggle" type="button">
-                <span class="channel-icon">🔥</span>
-                <span>شومینه هیزمی</span>
-              </button>
+              <button class="channel-toggle" type="button"><span>🔥</span><span>شومینه هیزمی</span></button>
               <input type="range" class="channel-slider" min="0" max="1" step="0.02" value="0.5" />
             </div>
-
             <div class="mixer-channel" data-sound="stream">
-              <button class="channel-toggle" type="button">
-                <span class="channel-icon">🏞️</span>
-                <span>جویبار و نسیم</span>
-              </button>
+              <button class="channel-toggle" type="button"><span>🏞️</span><span>جویبار و نسیم</span></button>
               <input type="range" class="channel-slider" min="0" max="1" step="0.02" value="0.45" />
             </div>
-
             <div class="mixer-channel" data-sound="library">
-              <button class="channel-toggle" type="button">
-                <span class="channel-icon">🏛️</span>
-                <span>فضای کتابخانه</span>
-              </button>
+              <button class="channel-toggle" type="button"><span>🏛️</span><span>فضای کتابخانه</span></button>
               <input type="range" class="channel-slider" min="0" max="1" step="0.02" value="0.45" />
             </div>
-
             <div class="mixer-channel" data-sound="pad">
-              <button class="channel-toggle" type="button">
-                <span class="channel-icon">🎹</span>
-                <span>پد تمرکز ۱ (گرم)</span>
-              </button>
+              <button class="channel-toggle" type="button"><span>🎹</span><span>پد تمرکز ۱ (گرم)</span></button>
               <input type="range" class="channel-slider" min="0" max="1" step="0.02" value="0.35" />
             </div>
-
             <div class="mixer-channel" data-sound="pad2">
-              <button class="channel-toggle" type="button">
-                <span class="channel-icon">✨</span>
-                <span>پد تمرکز ۲ (سینماتیک)</span>
-              </button>
+              <button class="channel-toggle" type="button"><span>✨</span><span>پد تمرکز ۲ (سینماتیک)</span></button>
               <input type="range" class="channel-slider" min="0" max="1" step="0.02" value="0.4" />
             </div>
           </div>
@@ -1315,27 +437,14 @@
             <div class="card-title">📊 استمرار و عملکرد</div>
             <span style="font-size: 0.76rem; color: var(--text-muted);" id="heatmapHoverInfo">۱۰ هفته اخیر</span>
           </div>
-
           <div class="stats-grid">
-            <div class="mini-stat-box">
-              <span class="val" id="streakStat">۰ روز</span>
-              <span class="lbl">استمرار</span>
-            </div>
-            <div class="mini-stat-box">
-              <span class="val" id="todayFocusStat">۰ د</span>
-              <span class="lbl">تمرکز امروز</span>
-            </div>
-            <div class="mini-stat-box">
-              <span class="val" id="totalDoneStat">۰</span>
-              <span class="lbl">کل کارها</span>
-            </div>
+            <div class="mini-stat-box"><span class="val" id="streakStat">۰ روز</span><span class="lbl">استمرار</span></div>
+            <div class="mini-stat-box"><span class="val" id="todayFocusStat">۰ د</span><span class="lbl">تمرکز امروز</span></div>
+            <div class="mini-stat-box"><span class="val" id="totalDoneStat">۰</span><span class="lbl">کل کارها</span></div>
           </div>
-
           <div class="heatmap-scroll">
             <div class="heatmap-wrapper">
-              <div class="heatmap-weekdays">
-                <span>ش</span><span>ی</span><span>د</span><span>س</span><span>چ</span><span>پ</span><span>ج</span>
-              </div>
+              <div class="heatmap-weekdays"><span>ش</span><span>ی</span><span>د</span><span>س</span><span>چ</span><span>پ</span><span>ج</span></div>
               <div class="heatmap-grid" id="heatmapGrid"></div>
             </div>
           </div>
@@ -1343,56 +452,48 @@
       </div>
     </main>
 
-    <section class="card study-guide-card" id="studyGuideSection">
+    <section class="card" id="studyGuideSection">
       <div class="card-header" style="margin-bottom: 6px;">
         <div class="card-title">💡 تکنیک‌های طلایی و علمی برای مطالعه و یادگیری عمیق</div>
         <div class="guide-tabs" id="guideTabs">
-          <button class="guide-tab active" data-cat="all">همه نکات (۹)</button>
-          <button class="guide-tab" data-cat="learning">یادگیری عمیق</button>
-          <button class="guide-tab" data-cat="focus">مدیریت زمان و تمرکز</button>
-          <button class="guide-tab" data-cat="env">محیط، صوت و خواب</button>
+          <button type="button" class="guide-tab active" data-cat="all">همه نکات (۹)</button>
+          <button type="button" class="guide-tab" data-cat="learning">یادگیری عمیق</button>
+          <button type="button" class="guide-tab" data-cat="focus">مدیریت زمان و تمرکز</button>
+          <button type="button" class="guide-tab" data-cat="env">محیط، صوت و خواب</button>
         </div>
       </div>
-
       <div class="study-tips-grid" id="studyTipsGrid"></div>
     </section>
   </div>
 
-  <!-- مودال آلارم پایان تایمر -->
+  <!-- مودال آلارم -->
   <div class="modal-backdrop" id="alarmModal">
     <div class="modal-box alarm-box">
       <div class="alarm-bell-anim">⏰</div>
-      <h2 style="font-size: 1.45rem; font-weight: 900; margin-bottom: 8px;">وقت پارت تموم شد!</h2>
-      <p id="alarmDesc" style="color: var(--text-secondary); margin-bottom: 22px; font-size: 0.96rem;">
-        آفرین! یک پارت تمرکز با موفقیت ثبت شد. الان وقت یک استراحت واقعی هست.
-      </p>
-      <button class="play-btn" id="dismissAlarmBtn" style="width: 100%; max-width: none;">
-        🔕 باشه، قطع آلارم
-      </button>
+      <h2 style="font-size: 1.4rem; font-weight: 900; margin-bottom: 8px;">وقت پارت تموم شد!</h2>
+      <p id="alarmDesc" style="color: var(--text-secondary); margin-bottom: 20px; font-size: 0.95rem;"></p>
+      <button type="button" class="play-btn" id="dismissAlarmBtn" style="width: 100%; max-width: none;">🔕 باشه، قطع آلارم</button>
     </div>
   </div>
 
-  <!-- مودال آرشیو، روتین‌ها و بکاپ -->
+  <!-- مودال آرشیو و بکاپ -->
   <div class="modal-backdrop" id="archiveModal">
     <div class="modal-box">
       <div class="card-header">
-        <div class="card-title">🗂️ برنامه‌های ذخیره، آرشیو و پشتیبان‌گیری</div>
-        <button class="btn-chip" id="closeArchiveBtn">بستن ✕</button>
+        <div class="card-title">🗂️ برنامه‌های ذخیره، آرشیو و بکاپ</div>
+        <button type="button" class="btn-chip" id="closeArchiveBtn">بستن ✕</button>
       </div>
-
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <button class="btn-chip active" id="exportBackupBtn">⬇️ دانلود بکاپ (JSON)</button>
+        <button type="button" class="btn-chip active" id="exportBackupBtn">⬇️ دانلود بکاپ (JSON)</button>
         <label class="btn-chip" style="cursor:pointer;">
           ⬆️ بازیابی از بکاپ
           <input type="file" id="importBackupInput" accept=".json" style="display:none;" />
         </label>
       </div>
-
       <div class="modal-section">
         <h3 style="font-size: 1rem; margin-bottom: 6px;">📌 روتین‌های ذخیره‌شده</h3>
         <div id="routinesList"></div>
       </div>
-
       <div class="modal-section">
         <h3 style="font-size: 1rem; margin-bottom: 6px;">📜 آرشیو کارهای انجام‌شده</h3>
         <div id="archiveList" style="max-height: 220px; overflow-y: auto;"></div>
@@ -1400,19 +501,21 @@
     </div>
   </div>
 
-  <!-- مودال راهنمای نصب اپلیکیشن (PWA) -->
+  <!-- مودال نصب اپلیکیشن -->
   <div class="modal-backdrop" id="installModal">
-    <div class="modal-box" style="max-width: 520px;">
+    <div class="modal-box" style="max-width: 540px;">
       <div class="card-header">
-        <div class="card-title">📲 نصب «هم‌قدم» روی گوشی و دسکتاپ</div>
-        <button class="btn-chip" id="closeInstallBtn">بستن ✕</button>
+        <div class="card-title">📲 نصب «هم‌قدم» روی گوشی و کامپیوتر</div>
+        <button type="button" class="btn-chip" id="closeInstallBtn">بستن ✕</button>
       </div>
       <div style="font-size: 0.9rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 12px;">
-        <p><strong>۱. در آیفون (Safari):</strong> دکمه <strong>Share (مربع با فلش بالا)</strong> رو بزن و گزینه <strong>Add to Home Screen</strong> رو انتخاب کن.</p>
-        <p><strong>۲. در اندروید، ویندوز و مک (Chrome / Edge):</strong> فایل‌ها (`index.html`, `manifest.json`, `sw.js` و دو آیکون زیر) رو توی گیت‌هاب آپلود کن تا دکمه نصب مستقیم برات فعال بشه.</p>
-        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px;">
-          <button class="btn-chip active" id="dlIcon192Btn">⬇️ دانلود icon-192.png</button>
-          <button class="btn-chip active" id="dlIcon512Btn">⬇️ دانلود icon-512.png</button>
+        <p><strong>در آیفون (با Safari):</strong> دکمه <strong>Share</strong> پایین صفحه رو بزن و گزینه <strong>Add to Home Screen</strong> رو انتخاب کن.</p>
+        <p><strong>در اندروید و ویندوز (برای نصب روی گیت‌هاب):</strong> مطمئن شو هر ۴ فایل زیر رو دقیقاً کنار `index.html` توی گیت‌هاب آپلود کردی (اینجا با یک کلیک بدون پسوند اضافی دانلودشون کن):</p>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" class="btn-chip active" id="dlIcon192Btn">⬇️ icon-192.png</button>
+          <button type="button" class="btn-chip active" id="dlIcon512Btn">⬇️ icon-512.png</button>
+          <button type="button" class="btn-chip active" id="dlManifestBtn">⬇️ manifest.json</button>
+          <button type="button" class="btn-chip active" id="dlSwBtn">⬇️ sw.js</button>
         </div>
       </div>
     </div>
@@ -1420,400 +523,191 @@
 
   <script>
     const MAX_MAIN_TASKS = 6;
+    const toFaDigits = (s) => String(s).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    const getLocalDateKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    const formatJalali = (d, opts) => {
+      try { return new Intl.DateTimeFormat('fa-IR-u-ca-persian', opts).format(d); }
+      catch { try { return d.toLocaleDateString('fa-IR'); } catch { return getLocalDateKey(d); } }
+    };
+    const escapeHtml = (s) => { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; };
+    const cloneObj = (o) => JSON.parse(JSON.stringify(o));
+    const showToast = (msg) => {
+      const t = document.getElementById('toast');
+      t.textContent = msg; t.classList.add('show');
+      clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('show'), 2600);
+    };
 
-    // ==========================================
-    // رندر لوگوی دقیق هم‌قدم به PNG (۱۹۲ و ۵۱۲) برای آیکون گوشی
-    // ==========================================
+    // لوگوی PNG برای آیکون گوشی
     const generateLogoPng = (size) => {
       const canvas = document.createElement('canvas');
-      canvas.width = size;
-      canvas.height = size;
+      canvas.width = size; canvas.height = size;
       const ctx = canvas.getContext('2d');
-
-      // پس‌زمینه سرمه‌ای عمیق (نسخه تیره آیکون)
-      const r = size * 0.22;
-      ctx.beginPath();
-      ctx.moveTo(r, 0);
-      ctx.lineTo(size - r, 0);
-      ctx.quadraticCurveTo(size, 0, size, r);
-      ctx.lineTo(size, size - r);
-      ctx.quadraticCurveTo(size, size, size - r, size);
-      ctx.lineTo(r, size);
-      ctx.quadraticCurveTo(0, size, 0, size - r);
-      ctx.lineTo(0, r);
-      ctx.quadraticCurveTo(0, 0, r, 0);
-      ctx.closePath();
       ctx.fillStyle = '#0B182C';
-      ctx.fill();
-
+      ctx.fillRect(0, 0, size, size);
       const s = size / 128;
-      ctx.save();
-      ctx.scale(s, s);
-
-      // ۱. سه پرتو بالای سر
-      ctx.strokeStyle = '#5FE3B3';
-      ctx.lineWidth = 5.2;
-      ctx.lineCap = 'round';
-      ctx.beginPath();
-      ctx.moveTo(64, 16); ctx.lineTo(64, 25);
-      ctx.moveTo(47, 22); ctx.lineTo(53, 28);
-      ctx.moveTo(81, 22); ctx.lineTo(75, 28);
-      ctx.stroke();
-
-      // ۲. دایره نارنجی مرجانی
-      ctx.beginPath();
-      ctx.arc(64, 38, 9.5, 0, Math.PI * 2);
-      ctx.fillStyle = '#F47D4B';
-      ctx.fill();
-
-      // ۳. قوس سبز
-      ctx.beginPath();
-      ctx.moveTo(41, 58);
-      ctx.bezierCurveTo(47, 49, 55, 50, 64, 53.5);
-      ctx.bezierCurveTo(73, 50, 81, 49, 87, 58);
-      ctx.lineTo(64, 69);
-      ctx.closePath();
-      ctx.fillStyle = '#45C897';
-      ctx.fill();
-
-      // ۴. جلد بیرونی آبی کتاب
-      ctx.beginPath();
-      ctx.moveTo(20, 65);
-      ctx.bezierCurveTo(20, 61, 24, 60, 29, 61);
-      ctx.lineTo(64, 73);
-      ctx.lineTo(99, 61);
-      ctx.bezierCurveTo(104, 60, 108, 61, 108, 65);
-      ctx.lineTo(111, 91);
-      ctx.bezierCurveTo(111, 94, 108, 95, 104, 94);
-      ctx.bezierCurveTo(89, 91, 74, 93, 64, 102);
-      ctx.bezierCurveTo(54, 93, 39, 91, 24, 94);
-      ctx.bezierCurveTo(20, 95, 17, 94, 17, 91);
-      ctx.closePath();
-      ctx.fillStyle = '#163B68';
-      ctx.fill();
-
-      // ۵. روبان بوکمارک سبز
-      ctx.beginPath();
-      ctx.moveTo(82, 82);
-      ctx.lineTo(92, 82);
-      ctx.lineTo(92, 108);
-      ctx.lineTo(87, 103);
-      ctx.lineTo(82, 108);
-      ctx.closePath();
-      ctx.fillStyle = '#45C897';
-      ctx.fill();
-
-      // ۶. برگه سمت چپ
-      ctx.beginPath();
-      ctx.moveTo(27, 59);
-      ctx.bezierCurveTo(27, 55, 30, 53, 34, 54);
-      ctx.bezierCurveTo(45, 56, 55, 60, 62, 67);
-      ctx.lineTo(62, 96);
-      ctx.bezierCurveTo(53, 88, 41, 85, 25, 87);
-      ctx.bezierCurveTo(24, 77, 25, 68, 27, 59);
-      ctx.closePath();
-      ctx.fillStyle = '#FAF4EA';
-      ctx.fill();
-      ctx.strokeStyle = '#0B182C';
-      ctx.lineWidth = 3.5;
-      ctx.lineJoin = 'round';
-      ctx.stroke();
-
-      // ۷. برگه سمت راست
-      ctx.beginPath();
-      ctx.moveTo(101, 59);
-      ctx.bezierCurveTo(101, 55, 98, 53, 94, 54);
-      ctx.bezierCurveTo(83, 56, 73, 60, 66, 67);
-      ctx.lineTo(66, 96);
-      ctx.bezierCurveTo(75, 88, 87, 85, 103, 87);
-      ctx.bezierCurveTo(104, 77, 103, 68, 101, 59);
-      ctx.closePath();
-      ctx.fillStyle = '#FAF4EA';
-      ctx.fill();
-      ctx.stroke();
-
-      // ۸. خط‌های متن روی صفحات
-      ctx.strokeStyle = '#0B182C';
-      ctx.lineWidth = 3.2;
-      ctx.lineCap = 'round';
-      ctx.beginPath();
-      ctx.moveTo(34, 65); ctx.quadraticCurveTo(45, 66, 54, 71);
-      ctx.moveTo(33, 75); ctx.quadraticCurveTo(44, 76, 54, 81);
-      ctx.moveTo(94, 65); ctx.quadraticCurveTo(83, 66, 74, 71);
-      ctx.moveTo(95, 75); ctx.quadraticCurveTo(84, 76, 74, 81);
-      ctx.stroke();
-
+      ctx.save(); ctx.scale(s, s);
+      ctx.strokeStyle = '#5FE3B3'; ctx.lineWidth = 5.2; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(64,16); ctx.lineTo(64,25); ctx.moveTo(47,22); ctx.lineTo(53,28); ctx.moveTo(81,22); ctx.lineTo(75,28); ctx.stroke();
+      ctx.beginPath(); ctx.arc(64,38,9.5,0,Math.PI*2); ctx.fillStyle = '#F47D4B'; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(41,58); ctx.bezierCurveTo(47,49,55,50,64,53.5); ctx.bezierCurveTo(73,50,81,49,87,58); ctx.lineTo(64,69); ctx.closePath(); ctx.fillStyle = '#45C897'; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(20,65); ctx.bezierCurveTo(20,61,24,60,29,61); ctx.lineTo(64,73); ctx.lineTo(99,61); ctx.bezierCurveTo(104,60,108,61,108,65); ctx.lineTo(111,91); ctx.bezierCurveTo(111,94,108,95,104,94); ctx.bezierCurveTo(89,91,74,93,64,102); ctx.bezierCurveTo(54,93,39,91,24,94); ctx.bezierCurveTo(20,95,17,94,17,91); ctx.closePath(); ctx.fillStyle = '#163B68'; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(82,82); ctx.lineTo(92,82); ctx.lineTo(92,108); ctx.lineTo(87,103); ctx.lineTo(82,108); ctx.closePath(); ctx.fillStyle = '#45C897'; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(27,59); ctx.bezierCurveTo(27,55,30,53,34,54); ctx.bezierCurveTo(45,56,55,60,62,67); ctx.lineTo(62,96); ctx.bezierCurveTo(53,88,41,85,25,87); ctx.bezierCurveTo(24,77,25,68,27,59); ctx.closePath(); ctx.fillStyle = '#FAF4EA'; ctx.fill(); ctx.strokeStyle = '#0B182C'; ctx.lineWidth = 3.5; ctx.lineJoin = 'round'; ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(101,59); ctx.bezierCurveTo(101,55,98,53,94,54); ctx.bezierCurveTo(83,56,73,60,66,67); ctx.lineTo(66,96); ctx.bezierCurveTo(75,88,87,85,103,87); ctx.bezierCurveTo(104,77,103,68,101,59); ctx.closePath(); ctx.fillStyle = '#FAF4EA'; ctx.fill(); ctx.stroke();
+      ctx.strokeStyle = '#0B182C'; ctx.lineWidth = 3.2; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(34,65); ctx.quadraticCurveTo(45,66,54,71); ctx.moveTo(33,75); ctx.quadraticCurveTo(44,76,54,81); ctx.moveTo(94,65); ctx.quadraticCurveTo(83,66,74,71); ctx.moveTo(95,75); ctx.quadraticCurveTo(84,76,74,81); ctx.stroke();
       ctx.restore();
       return canvas.toDataURL('image/png');
     };
 
-    (() => {
-      try {
-        const appleIcon = document.createElement('link');
-        appleIcon.rel = 'apple-touch-icon';
-        appleIcon.href = generateLogoPng(180);
-        document.head.appendChild(appleIcon);
-      } catch {}
-    })();
+    try {
+      const al = document.createElement('link'); al.rel = 'apple-touch-icon'; al.href = generateLogoPng(180); document.head.appendChild(al);
+    } catch {}
 
+    // سرویس‌ورکر با بروزرسانی خودکار
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
+        navigator.serviceWorker.register('./sw.js').then(reg => { try { reg.update(); } catch {} }).catch(() => {});
       });
     }
 
     let deferredPrompt = null;
-    window.addEventListener('beforeinstallprompt', (e) => {
-      e.preventDefault();
-      deferredPrompt = e;
-    });
+    window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferredPrompt = e; });
 
     document.getElementById('installAppBtn').addEventListener('click', async () => {
       if (deferredPrompt) {
         deferredPrompt.prompt();
-        const { outcome } = await deferredPrompt.userChoice;
+        const res = await deferredPrompt.userChoice;
         deferredPrompt = null;
-        if (outcome === 'accepted') showToast('در حال نصب هم‌قدم روی دستگاه...');
+        if (res.outcome === 'accepted') showToast('در حال نصب هم‌قدم...');
       } else {
         document.getElementById('installModal').classList.add('open');
       }
     });
+    document.getElementById('closeInstallBtn').addEventListener('click', () => document.getElementById('installModal').classList.remove('open'));
+    document.getElementById('installModal').addEventListener('click', (e) => { if (e.target.id === 'installModal') e.target.classList.remove('open'); });
 
-    document.getElementById('closeInstallBtn').addEventListener('click', () => {
-      document.getElementById('installModal').classList.remove('open');
-    });
-
-    const downloadPngIcon = (size, filename) => {
+    const dlTextFile = (name, content, mime) => {
       const a = document.createElement('a');
-      a.href = generateLogoPng(size);
-      a.download = filename;
-      a.click();
+      a.href = URL.createObjectURL(new Blob([content], { type: mime }));
+      a.download = name; a.click();
     };
-    document.getElementById('dlIcon192Btn').addEventListener('click', () => downloadPngIcon(192, 'icon-192.png'));
-    document.getElementById('dlIcon512Btn').addEventListener('click', () => downloadPngIcon(512, 'icon-512.png'));
+    const dlPng = (sz, name) => { const a = document.createElement('a'); a.href = generateLogoPng(sz); a.download = name; a.click(); };
+    document.getElementById('dlIcon192Btn').addEventListener('click', () => dlPng(192, 'icon-192.png'));
+    document.getElementById('dlIcon512Btn').addEventListener('click', () => dlPng(512, 'icon-512.png'));
+    document.getElementById('dlManifestBtn').addEventListener('click', () => dlTextFile('manifest.json', JSON.stringify({
+      name: "هم‌قدم | میز کار هوشمند مطالعه", short_name: "هم‌قدم", start_url: "./index.html", scope: "./",
+      display: "standalone", background_color: "#0b182c", theme_color: "#0e1117", dir: "rtl", lang: "fa",
+      icons: [{ src: "./icon-192.png", sizes: "192x192", type: "image/png" }, { src: "./icon-512.png", sizes: "512x512", type: "image/png" }]
+    }, null, 2), 'application/json'));
+    document.getElementById('dlSwBtn').addEventListener('click', () => dlTextFile('sw.js',
+`const CACHE_NAME = 'hamghadam-v3';
+self.addEventListener('install', (e) => { self.skipWaiting(); });
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))));
+  self.clients.claim();
+});
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET') return;
+  e.respondWith(
+    fetch(e.request).then(res => {
+      const copy = res.clone();
+      caches.open(CACHE_NAME).then(c => c.put(e.request, copy)).catch(()=>{});
+      return res;
+    }).catch(() => caches.match(e.request))
+  );
+});`, 'application/javascript'));
 
-    // ==========================================
-    // ابزارهای کمکی
-    // ==========================================
-    const toFaDigits = (str) => String(str).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
-
-    const getLocalDateKey = (date = new Date()) => {
-      const y = date.getFullYear();
-      const m = String(date.getMonth() + 1).padStart(2, '0');
-      const d = String(date.getDate()).padStart(2, '0');
-      return `${y}-${m}-${d}`;
-    };
-
-    const formatJalali = (date, options) => {
-      try {
-        return new Intl.DateTimeFormat('fa-IR-u-ca-persian', options).format(date);
-      } catch {
-        return new Intl.DateTimeFormat('fa-IR', options).format(date);
-      }
-    };
-
-    const escapeHtml = (str) => {
-      const div = document.createElement('div');
-      div.textContent = str;
-      return div.innerHTML;
-    };
-
-    const showToast = (msg) => {
-      const t = document.getElementById('toast');
-      t.textContent = msg;
-      t.classList.add('show');
-      clearTimeout(t._timer);
-      t._timer = setTimeout(() => t.classList.remove('show'), 2600);
-    };
-
-    let wakeLock = null;
-    const requestWakeLock = async () => {
-      try { if ('wakeLock' in navigator && !wakeLock) wakeLock = await navigator.wakeLock.request('screen'); } catch {}
-    };
-    const releaseWakeLock = async () => {
-      try { if (wakeLock) { await wakeLock.release(); wakeLock = null; } } catch {}
-    };
-
-    // ==========================================
     // نکات علمی مطالعه
-    // ==========================================
     const STUDY_TIPS = [
-      {
-        cat: 'learning', catLabel: 'یادگیری عمیق', icon: '🧠',
-        title: 'بازیابی فعال (Active Recall)',
-        desc: 'بعد از خواندن هر بخش، کتاب یا جزوه را ببند و هر چه یادت مانده بنویس یا بلند توضیح بده. مغز دقیقاً زمانی که برای بیرون کشیدنِ مطلب به زحمت می‌افتد، مسیر عصبی را قوی‌تر و ماندگارتر می‌سازد.'
-      },
-      {
-        cat: 'learning', catLabel: 'یادگیری عمیق', icon: '📆',
-        title: 'تکرار با فاصله زمانی',
-        desc: 'مرورها را در بازه‌های منظم و رو‌به‌رشد انجام بده (مثلاً فردا، ۳ روز بعد و دو هفته بعد) تا مطلب وارد حافظه بلندمدت شود؛ نه اینکه همه‌چیز را یک‌جا و تحت فشار شب امتحان بخوانی.'
-      },
-      {
-        cat: 'learning', catLabel: 'یادگیری عمیق', icon: '💡',
-        title: 'تکنیک فاینمن',
-        desc: 'مفهوم را طوری ساده و بدون اصطلاحات پیچیده توضیح بده که انگار برای یک فرد تازه‌کار تعریف می‌کنی. هر جا گیر کردی یا مجبور شدی پیچیده حرف بزنی، یعنی آن قسمت را هنوز عمیق نفهمیده‌ای.'
-      },
-      {
-        cat: 'learning', catLabel: 'یادگیری عمیق', icon: '🔀',
-        title: 'درهم‌آمیزی مطالب (Interleaving)',
-        desc: 'به جای اینکه ساعت‌ها فقط یک تیپ سؤال یا یک فصل تکراری را کار کنی، موضوعات و تیپ‌های مرتبط را با هم ترکیب کن تا مغز یاد بگیرد تشخیص دهد: «الان باید از کدام روش استفاده کنم؟»'
-      },
-      {
-        cat: 'focus', catLabel: 'مدیریت زمان و تمرکز', icon: '⏱️',
-        title: 'بازه تمرکز + استراحت واقعی',
-        desc: 'با بلوک‌های مشخص کار کن (مثل ۲۵، ۵۰ یا ۹۰ دقیقه تمرکز خالص) و بعد استراحت واقعی داشته باش. استراحت یعنی بلند شدن، آب خوردن و نگاه کردن به دوردست—نه پریدن توی نوتیفیکیشن‌ها و شبکه‌های اجتماعی.'
-      },
-      {
-        cat: 'focus', catLabel: 'مدیریت زمان و تمرکز', icon: '🎯',
-        title: 'قانون یک کار در هر لحظه',
-        desc: 'گوشی را دور از دسترس یا روی حالت بی‌مزاحمت بگذار و فقط روی یک تسک مشخص تمرکز کن. جابه‌جایی مداوم بین کارها، تمرکز عمیق را می‌شکند و زمان را می‌بلعد.'
-      },
-      {
-        cat: 'env', catLabel: 'محیط، صوت و خواب', icon: '🪴',
-        title: 'محیط تمیز و کم‌حواس‌پرتی',
-        desc: 'میز مرتب، نور مناسب و دور کردن وسایل اضافه از دید، به ذهن سیگنال می‌دهد وقت کار جدی است و کمک می‌کند خیلی سریع‌تر وارد حالت تمرکز (Flow) شوی.'
-      },
-      {
-        cat: 'env', catLabel: 'محیط، صوت و خواب', icon: '🎧',
-        title: 'صوت پس‌زمینه بی‌کلام',
-        desc: 'اگر با صدای بی‌کلام بهتر تمرکز می‌کنی، از صداهای طبیعی و بدون شعر (مثل باران یا پد تمرکز سینماتیک توی میکسر همین سایت) استفاده کن تا صداهای مزاحم اطراف حواست را پرت نکنند.'
-      },
-      {
-        cat: 'env', catLabel: 'محیط، صوت و خواب', icon: '😴',
-        title: 'تثبیت یادگیری در خواب کافی',
-        desc: 'تثبیت خاطرات و مطالب روزانه در خواب عمیق اتفاق می‌افتد؛ بیدار ماندن‌های افراطی و کم‌خوابی، تمرکز و حافظه فردا را تخریب می‌کند و زحمت مطالعه امروزت را هدر می‌دهد.'
-      }
+      { cat:'learning', catLabel:'یادگیری عمیق', icon:'🧠', title:'بازیابی فعال (Active Recall)', desc:'بعد از خواندن هر بخش، کتاب را ببند و هر چه یادت مانده بنویس یا بلند توضیح بده. مغز زمانی که برای بیرون کشیدن مطلب به زحمت می‌افتد، مسیر عصبی را قوی‌تر می‌سازد.' },
+      { cat:'learning', catLabel:'یادگیری عمیق', icon:'📆', title:'تکرار با فاصله زمانی', desc:'مرورها را در بازه‌های رو‌به‌رشد پخش کن (فردا، ۳ روز بعد، دو هفته بعد) تا مطلب وارد حافظه بلندمدت شود؛ نه اینکه همه‌چیز را شب امتحان بخوانی.' },
+      { cat:'learning', catLabel:'یادگیری عمیق', icon:'💡', title:'تکنیک فاینمن', desc:'موضوع را طوری ساده توضیح بده که انگار برای یک تازه‌کار تعریف می‌کنی. هر جا گیر کردی یا پیچیده گفتی، یعنی آن بخش را هنوز عمیق نفهمیده‌ای.' },
+      { cat:'learning', catLabel:'یادگیری عمیق', icon:'🔀', title:'درهم‌آمیزی مطالب', desc:'به جای حل ساعت‌ها یک تیپ سؤال تکراری، مباحث مرتبط را با هم ترکیب کن تا مغز یاد بگیرد تشخیص دهد الان از کدام روش استفاده کند.' },
+      { cat:'focus', catLabel:'مدیریت زمان و تمرکز', icon:'⏱️', title:'بازه تمرکز + استراحت واقعی', desc:'با بلوک‌های مشخص کار کن (۲۵، ۵۰ یا ۹۰ دقیقه) و بعد استراحت واقعی داشته باش؛ یعنی بلند شدن و آب خوردن، نه چرخیدن در شبکه‌های اجتماعی.' },
+      { cat:'focus', catLabel:'مدیریت زمان و تمرکز', icon:'🎯', title:'قانون یک کار در هر لحظه', desc:'گوشی را دور از دسترس یا روی حالت بی‌مزاحمت بگذار و فقط روی یک تسک تمرکز کن. جابه‌جایی مداوم بین کارها تمرکز عمیق را می‌شکند.' },
+      { cat:'env', catLabel:'محیط، صوت و خواب', icon:'🪴', title:'محیط تمیز و کم‌حواس‌پرتی', desc:'میز مرتب، نور کافی و دور کردن وسایل اضافه به ذهن سیگنال می‌دهد وقت کار جدی است و سرعت ورود به تمرکز را بالا می‌برد.' },
+      { cat:'env', catLabel:'محیط، صوت و خواب', icon:'🎧', title:'صوت پس‌زمینه بی‌کلام', desc:'از صداهای طبیعی و بدون شعر (مثل باران یا پد تمرکز سینماتیک توی میکسر همین سایت) استفاده کن تا صداهای مزاحم اطراف حواست را پرت نکنند.' },
+      { cat:'env', catLabel:'محیط، صوت و خواب', icon:'😴', title:'تثبیت یادگیری در خواب کافی', desc:'تثبیت نهایی مطالب روزانه در خواب عمیق اتفاق می‌افتد؛ کم‌خوابی تمرکز و حافظه فردا را تخریب می‌کند و زحمت مطالعه امروزت را هدر می‌دهد.' }
     ];
 
-    const renderStudyTips = (filterCat = 'all') => {
-      const grid = document.getElementById('studyTipsGrid');
-      const items = filterCat === 'all' ? STUDY_TIPS : STUDY_TIPS.filter(t => t.cat === filterCat);
-      grid.innerHTML = items.map(t => `
+    const renderStudyTips = (cat = 'all') => {
+      const items = cat === 'all' ? STUDY_TIPS : STUDY_TIPS.filter(t => t.cat === cat);
+      document.getElementById('studyTipsGrid').innerHTML = items.map(t => `
         <article class="tip-card">
           <span class="tip-cat-badge">${t.catLabel}</span>
           <h3 class="tip-title"><span>${t.icon}</span><span>${t.title}</span></h3>
           <p class="tip-desc">${t.desc}</p>
-        </article>
-      `).join('');
+        </article>`).join('');
     };
 
     document.getElementById('guideTabs').addEventListener('click', (e) => {
-      const btn = e.target.closest('.guide-tab');
-      if (!btn) return;
+      const btn = e.target.closest('.guide-tab'); if (!btn) return;
       document.querySelectorAll('.guide-tab').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      renderStudyTips(btn.dataset.cat);
+      btn.classList.add('active'); renderStudyTips(btn.dataset.cat);
     });
 
-    // ==========================================
-    // داده‌ها و ماندگاری
-    // ==========================================
+    // وضعیت برنامه
     const STORAGE_KEY = 'hamghadam_pro_v2';
-    const THEMES = [
-      { id: 'liquid', label: 'لیکویید گلس' },
-      { id: 'studio', label: 'استودیو' },
-      { id: 'paper', label: 'کاغذ گرم' },
-      { id: 'forest', label: 'جنگل' }
-    ];
-
+    const THEMES = [{ id:'studio', label:'استودیو' }, { id:'paper', label:'کاغذ گرم' }, { id:'forest', label:'جنگل' }];
     const defaultState = {
-      theme: 'liquid',
-      liquidSeen: true,
-      sfxEnabled: true,
-      top3: [
-        { id: 't1', text: 'پارت ۱: مطالعه عمیق و بازیابی فعال', completed: false },
-        { id: 't2', text: 'حل تمرین‌های ترکیبی فصل جدید', completed: false }
-      ],
-      backlog: [{ id: 'b1', text: 'مرور سریع نکات جلسه قبل' }],
-      activeFocusTaskId: 't1',
-      todayParts: { date: getLocalDateKey(), count: 0 },
-      history: {},
-      archive: [],
-      routines: [
-        {
-          id: 'r_default',
-          name: 'روتین کامل درسی (۴ پارت)',
-          tasks: ['پارت ۱: یادگیری مبحث جدید (۹۰ دقیقه)', 'پارت ۲: تمرین و حل مسئله', 'پارت ۳: تست‌زنی زمان‌دار', 'مرور با فاصله زمانی (شب)']
-        }
-      ]
+      theme: 'studio', sfxEnabled: true,
+      top3: [{ id:'t1', text:'پارت ۱: مطالعه عمیق و بازیابی فعال', completed:false }, { id:'t2', text:'حل تمرین‌های ترکیبی فصل جدید', completed:false }],
+      backlog: [{ id:'b1', text:'مرور سریع نکات جلسه قبل' }],
+      activeFocusTaskId: 't1', todayParts: { date: getLocalDateKey(), count: 0 },
+      history: {}, archive: [],
+      routines: [{ id:'r_def', name:'روتین کامل درسی (۴ پارت)', tasks:['پارت ۱: یادگیری مبحث جدید (۹۰ دقیقه)','پارت ۲: تمرین و حل مسئله','پارت ۳: تست‌زنی زمان‌دار','مرور با فاصله زمانی (شب)'] }]
     };
 
     let state = (() => {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return structuredClone(defaultState);
-        const parsed = JSON.parse(raw);
-        const merged = {
-          ...structuredClone(defaultState),
-          ...parsed,
-          todayParts: parsed.todayParts?.date === getLocalDateKey()
-            ? parsed.todayParts
-            : { date: getLocalDateKey(), count: 0 }
-        };
-        if (!parsed.liquidSeen) {
-          merged.theme = 'liquid';
-          merged.liquidSeen = true;
-        }
-        return merged;
-      } catch {
-        return structuredClone(defaultState);
-      }
+        if (!raw) return cloneObj(defaultState);
+        const p = JSON.parse(raw);
+        const m = { ...cloneObj(defaultState), ...p };
+        if (!Array.isArray(m.top3)) m.top3 = cloneObj(defaultState.top3);
+        if (!Array.isArray(m.backlog)) m.backlog = [];
+        if (!Array.isArray(m.archive)) m.archive = [];
+        if (!Array.isArray(m.routines)) m.routines = cloneObj(defaultState.routines);
+        if (!THEMES.some(x => x.id === m.theme)) m.theme = 'studio';
+        m.todayParts = p.todayParts?.date === getLocalDateKey() ? p.todayParts : { date: getLocalDateKey(), count: 0 };
+        return m;
+      } catch { return cloneObj(defaultState); }
     })();
 
-    const saveState = () => {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+    const saveState = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} };
+    const recordActivity = (type, amt = 1) => {
+      const k = getLocalDateKey();
+      if (!state.history[k]) state.history[k] = { tasks: 0, focusMins: 0 };
+      if (type === 'task') state.history[k].tasks += amt;
+      if (type === 'focus') state.history[k].focusMins += amt;
+      saveState(); renderHeatmap();
     };
 
-    const recordActivity = (type, amount = 1) => {
-      const key = getLocalDateKey();
-      if (!state.history[key]) state.history[key] = { tasks: 0, focusMins: 0 };
-      if (type === 'task') state.history[key].tasks += amount;
-      if (type === 'focus') state.history[key].focusMins += amount;
-      saveState();
-      renderHeatmap();
-    };
-
-    // ==========================================
-    // موتور صدای پیشرفته (شامل پد ۲ سینماتیک + آلارم)
-    // ==========================================
+    // موتور صوتی ضدخطا
     let audioCtx = null;
     const channels = {};
-
     const ensureAudioCtx = () => {
-      if (!audioCtx) {
-        const Ctx = window.AudioContext || window.webkitAudioContext;
-        audioCtx = new Ctx();
-      }
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return false;
+      if (!audioCtx) audioCtx = new Ctx();
       if (audioCtx.state === 'suspended') audioCtx.resume();
+      return true;
     };
 
-    const createNoiseBuffer = (mode = 'pink', seconds = 4) => {
-      const len = audioCtx.sampleRate * seconds;
-      const buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
-      const data = buf.getChannelData(0);
-
+    const createNoiseBuffer = (mode = 'pink', sec = 4) => {
+      const len = audioCtx.sampleRate * sec, buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate), d = buf.getChannelData(0);
       if (mode === 'brown') {
-        let last = 0;
-        for (let i = 0; i < len; i++) {
-          const w = Math.random() * 2 - 1;
-          const out = (last + 0.02 * w) / 1.02;
-          last = out;
-          data[i] = out * 3.1;
-        }
+        let last = 0; for (let i=0; i<len; i++) { const out = (last + 0.02*(Math.random()*2-1))/1.02; last = out; d[i] = out*3.1; }
       } else if (mode === 'white') {
-        for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * 0.5;
+        for (let i=0; i<len; i++) d[i] = (Math.random()*2-1)*0.5;
       } else {
-        let b0=0, b1=0, b2=0, b3=0, b4=0, b5=0, b6=0;
-        for (let i = 0; i < len; i++) {
-          const w = Math.random() * 2 - 1;
-          b0 = 0.99886*b0 + w*0.0555179;
-          b1 = 0.99332*b1 + w*0.0750759;
-          b2 = 0.96900*b2 + w*0.1538520;
-          b3 = 0.86650*b3 + w*0.3104856;
-          b4 = 0.55000*b4 + w*0.5329522;
-          b5 = -0.7616*b5 - w*0.0168980;
-          data[i] = (b0+b1+b2+b3+b4+b5+b6 + w*0.5362) * 0.11;
-          b6 = w * 0.115926;
+        let b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0;
+        for (let i=0; i<len; i++) {
+          const w = Math.random()*2-1;
+          b0=0.99886*b0+w*0.0555179; b1=0.99332*b1+w*0.0750759; b2=0.96900*b2+w*0.1538520;
+          b3=0.86650*b3+w*0.3104856; b4=0.55000*b4+w*0.5329522; b5=-0.7616*b5-w*0.0168980;
+          d[i] = (b0+b1+b2+b3+b4+b5+b6+w*0.5362)*0.11; b6 = w*0.115926;
         }
       }
       return buf;
@@ -1821,160 +715,423 @@
 
     const playSfx = (type) => {
       if (!state.sfxEnabled) return;
-      ensureAudioCtx();
-      const now = audioCtx.currentTime;
-
-      if (type === 'check') {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(540, now);
-        osc.frequency.exponentialRampToValueAtTime(880, now + 0.08);
-        gain.gain.setValueAtTime(0.14, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        osc.start(now); osc.stop(now + 0.16);
-      } else if (type === 'click') {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = 'triangle';
-        osc.frequency.setValueAtTime(220, now);
-        osc.frequency.exponentialRampToValueAtTime(85, now + 0.03);
-        gain.gain.setValueAtTime(0.07, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.035);
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        osc.start(now); osc.stop(now + 0.04);
-      }
+      try {
+        if (!ensureAudioCtx()) return;
+        const now = audioCtx.currentTime, o = audioCtx.createOscillator(), g = audioCtx.createGain();
+        if (type === 'check') {
+          o.type = 'sine'; o.frequency.setValueAtTime(540, now); o.frequency.exponentialRampToValueAtTime(880, now + 0.08);
+          g.gain.setValueAtTime(0.14, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+          o.connect(g); g.connect(audioCtx.destination); o.start(now); o.stop(now + 0.16);
+        } else if (type === 'click') {
+          o.type = 'triangle'; o.frequency.setValueAtTime(220, now); o.frequency.exponentialRampToValueAtTime(85, now + 0.03);
+          g.gain.setValueAtTime(0.07, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.035);
+          o.connect(g); g.connect(audioCtx.destination); o.start(now); o.stop(now + 0.04);
+        }
+      } catch {}
     };
 
     const playAlarmChime = () => {
-      ensureAudioCtx();
-      const now = audioCtx.currentTime;
-      const notes = [587.33, 739.99, 880.00, 1174.66];
-      notes.forEach((freq, i) => {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.type = i % 2 === 0 ? 'sine' : 'triangle';
-        osc.frequency.setValueAtTime(freq, now + i * 0.13);
-        gain.gain.setValueAtTime(0.001, now + i * 0.13);
-        gain.gain.linearRampToValueAtTime(0.24, now + i * 0.13 + 0.02);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.13 + 1.0);
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        osc.start(now + i * 0.13); osc.stop(now + i * 0.13 + 1.05);
-      });
+      try {
+        if (!ensureAudioCtx()) return;
+        const now = audioCtx.currentTime;
+        [587.33, 739.99, 880.00, 1174.66].forEach((freq, i) => {
+          const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+          o.type = i % 2 === 0 ? 'sine' : 'triangle'; o.frequency.setValueAtTime(freq, now + i*0.13);
+          g.gain.setValueAtTime(0.001, now + i*0.13); g.gain.linearRampToValueAtTime(0.25, now + i*0.13 + 0.02); g.gain.exponentialRampToValueAtTime(0.001, now + i*0.13 + 1.0);
+          o.connect(g); g.connect(audioCtx.destination); o.start(now + i*0.13); o.stop(now + i*0.13 + 1.05);
+        });
+      } catch {}
     };
 
     const stopChannel = (type) => {
-      const ch = channels[type];
-      if (!ch || !ch.active) return;
-      ch.active = false;
-      ch.timers.forEach(t => clearTimeout(t));
-      ch.timers = [];
+      const ch = channels[type]; if (!ch || !ch.active) return;
+      ch.active = false; ch.timers.forEach(clearTimeout); ch.timers = [];
       try {
         ch.gainNode.gain.setTargetAtTime(0, audioCtx.currentTime, 0.12);
-        const oldNodes = [...ch.nodes];
-        setTimeout(() => oldNodes.forEach(n => { try { n.stop(); } catch {} }), 350);
+        const old = [...ch.nodes]; setTimeout(() => old.forEach(n => { try { n.stop(); } catch {} }), 350);
       } catch {}
       document.querySelector(`.mixer-channel[data-sound="${type}"]`)?.classList.remove('active');
     };
 
     const startChannel = (type, vol) => {
-      ensureAudioCtx();
-      const ch = { active: true, gainNode: audioCtx.createGain(), nodes: [], timers: [] };
-      ch.gainNode.gain.setValueAtTime(0.001, audioCtx.currentTime);
-      ch.gainNode.gain.setTargetAtTime(vol * 0.55, audioCtx.currentTime, 0.25);
-      ch.gainNode.connect(audioCtx.destination);
+      try {
+        if (!ensureAudioCtx()) return showToast('مرورگر از پخش صدا پشتیبانی نمی‌کند');
+        const ch = { active: true, gainNode: audioCtx.createGain(), nodes: [], timers: [] };
+        ch.gainNode.gain.setValueAtTime(0.001, audioCtx.currentTime);
+        ch.gainNode.gain.setTargetAtTime(vol * 0.55, audioCtx.currentTime, 0.25);
+        ch.gainNode.connect(audioCtx.destination);
 
-      if (type === 'rain') {
-        const src = audioCtx.createBufferSource();
-        src.buffer = createNoiseBuffer('pink');
-        src.loop = true;
-        const hp = audioCtx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 260;
-        const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1850;
-        src.connect(hp); hp.connect(lp); lp.connect(ch.gainNode);
-        src.start(); ch.nodes.push(src);
+        if (type === 'rain') {
+          const src = audioCtx.createBufferSource(); src.buffer = createNoiseBuffer('pink'); src.loop = true;
+          const hp = audioCtx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 260;
+          const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1850;
+          src.connect(hp); hp.connect(lp); lp.connect(ch.gainNode); src.start(); ch.nodes.push(src);
+          const drop = () => {
+            if (!ch.active) return;
+            const now = audioCtx.currentTime, o = audioCtx.createOscillator(), g = audioCtx.createGain(), f = 750 + Math.random()*1100;
+            o.type = 'sine'; o.frequency.setValueAtTime(f, now); o.frequency.exponentialRampToValueAtTime(f*1.35, now+0.035);
+            g.gain.setValueAtTime(0.025 + Math.random()*0.03, now); g.gain.exponentialRampToValueAtTime(0.0008, now+0.05);
+            o.connect(g); g.connect(ch.gainNode); o.start(now); o.stop(now+0.055);
+            ch.timers.push(setTimeout(drop, 90 + Math.random()*340));
+          };
+          drop();
+        } else if (type === 'fire') {
+          const src = audioCtx.createBufferSource(); src.buffer = createNoiseBuffer('brown'); src.loop = true;
+          const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 210;
+          src.connect(lp); lp.connect(ch.gainNode); src.start(); ch.nodes.push(src);
+          const cBuf = createNoiseBuffer('white', 1);
+          const crackle = () => {
+            if (!ch.active) return;
+            const now = audioCtx.currentTime, b = audioCtx.createBufferSource(); b.buffer = cBuf;
+            const hp = audioCtx.createBiquadFilter(); hp.type = 'bandpass'; hp.frequency.value = 2400 + Math.random()*2600; hp.Q.value = 2.2;
+            const g = audioCtx.createGain(); g.gain.setValueAtTime(0.18 + Math.random()*0.25, now); g.gain.exponentialRampToValueAtTime(0.001, now+0.02+Math.random()*0.02);
+            b.connect(hp); hp.connect(g); g.connect(ch.gainNode); b.start(now, Math.random()*0.8, 0.045);
+            ch.timers.push(setTimeout(crackle, 70 + Math.random()*480));
+          };
+          crackle();
+        } else if (type === 'stream') {
+          const src = audioCtx.createBufferSource(); src.buffer = createNoiseBuffer('pink'); src.loop = true;
+          const bp1 = audioCtx.createBiquadFilter(); bp1.type = 'bandpass'; bp1.frequency.value = 650; bp1.Q.value = 1.4;
+          const l1 = audioCtx.createOscillator(), lg1 = audioCtx.createGain(); l1.frequency.value = 0.22; lg1.gain.value = 320; l1.connect(lg1); lg1.connect(bp1.frequency);
+          const lp2 = audioCtx.createBiquadFilter(); lp2.type = 'lowpass'; lp2.frequency.value = 420;
+          const l2 = audioCtx.createOscillator(), lg2 = audioCtx.createGain(); l2.frequency.value = 0.08; lg2.gain.value = 250; l2.connect(lg2); lg2.connect(lp2.frequency);
+          src.connect(bp1); bp1.connect(ch.gainNode); src.connect(lp2); lp2.connect(ch.gainNode);
+          src.start(); l1.start(); l2.start(); ch.nodes.push(src, l1, l2);
+        } else if (type === 'library') {
+          const src = audioCtx.createBufferSource(); src.buffer = createNoiseBuffer('brown'); src.loop = true;
+          const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 340;
+          const pk = audioCtx.createBiquadFilter(); pk.type = 'peaking'; pk.frequency.value = 180; pk.gain.value = 4;
+          src.connect(lp); lp.connect(pk); pk.connect(ch.gainNode); src.start(); ch.nodes.push(src);
+        } else if (type === 'pad') {
+          const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 420;
+          const lfo = audioCtx.createOscillator(), lg = audioCtx.createGain();
+          lfo.frequency.value = 0.065; lg.gain.value = 180; lfo.connect(lg); lg.connect(lp.frequency); lfo.start(); ch.nodes.push(lfo);
+          [130.81, 196.00, 246.94, 293.66].forEach((f, i) => {
+            const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+            o.type = i === 0 ? 'triangle' : 'sine'; o.frequency.value = f; o.detune.value = (i % 2 === 0 ? 1 : -1) * 4;
+            g.gain.value = i === 0 ? 0.14 : 0.09; o.connect(g); g.connect(lp); o.start(); ch.nodes.push(o);
+          });
+          lp.connect(ch.gainNode);
+        } else if (type === 'pad2') {
+          const mf = audioCtx.createBiquadFilter(); mf.type = 'lowpass'; mf.frequency.value = 480; mf.Q.value = 0.7;
+          const fLfo = audioCtx.createOscillator(), fLg = audioCtx.createGain();
+          fLfo.frequency.value = 0.042; fLg.gain.value = 240; fLfo.connect(fLg); fLg.connect(mf.frequency); fLfo.start(); ch.nodes.push(fLfo);
+          const air = audioCtx.createBufferSource(); air.buffer = createNoiseBuffer('pink'); air.loop = true;
+          const aLp = audioCtx.createBiquadFilter(); aLp.type = 'lowpass'; aLp.frequency.value = 300;
+          const aG = audioCtx.createGain(); aG.gain.value = 0.032;
+          air.connect(aLp); aLp.connect(aG); aG.connect(ch.gainNode); air.start(); ch.nodes.push(air);
+          const sGain = audioCtx.createGain(); sGain.gain.value = 0.8;
+          const sLfo = audioCtx.createOscillator(), sDepth = audioCtx.createGain();
+          sLfo.frequency.value = 0.075; sDepth.gain.value = 0.2; sLfo.connect(sDepth); sDepth.connect(sGain.gain); sLfo.start(); ch.nodes.push(sLfo);
+          const voices = [
+            { f:87.31, t:'sine', g:0.16, p:0, d:0 }, { f:130.81, t:'triangle', g:0.08, p:-0.25, d:-5 }, { f:130.81, t:'sine', g:0.08, p:0.25, d:5 },
+            { f:196.00, t:'sine', g:0.075, p:-0.45, d:-7 }, { f:220.00, t:'sine', g:0.07, p:0.45, d:6 }, { f:329.63, t:'sine', g:0.055, p:-0.35, d:8 }, { f:329.63, t:'sine', g:0.055, p:0.35, d:-8 }
+          ];
+          voices.forEach((v, i) => {
+            const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+            o.type = v.t; o.frequency.value = v.f; o.detune.value = v.d; g.gain.value = v.g;
+            let tgt = mf;
+            if (audioCtx.createStereoPanner) { const pn = audioCtx.createStereoPanner(); pn.pan.value = v.p; pn.connect(mf); tgt = pn; }
+            o.connect(g);
+            if (i >= 5) { g.connect(sGain); sGain.connect(tgt); } else { g.connect(tgt); }
+            o.start(); ch.nodes.push(o);
+          });
+          mf.connect(ch.gainNode);
+        }
+        channels[type] = ch;
+        document.querySelector(`.mixer-channel[data-sound="${type}"]`)?.classList.add('active');
+      } catch {}
+    };
 
-        const spawnDrop = () => {
-          if (!ch.active) return;
-          const now = audioCtx.currentTime;
-          const osc = audioCtx.createOscillator();
-          const g = audioCtx.createGain();
-          const f = 750 + Math.random() * 1100;
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(f, now);
-          osc.frequency.exponentialRampToValueAtTime(f * 1.35, now + 0.035);
-          g.gain.setValueAtTime(0.025 + Math.random() * 0.03, now);
-          g.gain.exponentialRampToValueAtTime(0.0008, now + 0.05);
-          osc.connect(g); g.connect(ch.gainNode);
-          osc.start(now); osc.stop(now + 0.055);
-          ch.timers.push(setTimeout(spawnDrop, 90 + Math.random() * 340));
-        };
-        spawnDrop();
+    document.querySelectorAll('.mixer-channel').forEach(el => {
+      const type = el.dataset.sound, btn = el.querySelector('.channel-toggle'), sl = el.querySelector('.channel-slider');
+      btn.addEventListener('click', () => channels[type]?.active ? stopChannel(type) : startChannel(type, parseFloat(sl.value)));
+      sl.addEventListener('input', () => {
+        const v = parseFloat(sl.value);
+        if (channels[type]?.active && audioCtx) channels[type].gainNode.gain.setTargetAtTime(v*0.55, audioCtx.currentTime, 0.05);
+        else if (v > 0 && !channels[type]?.active) startChannel(type, v);
+      });
+    });
+    document.getElementById('muteAllBtn').addEventListener('click', () => Object.keys(channels).forEach(stopChannel));
 
-      } else if (type === 'fire') {
-        const src = audioCtx.createBufferSource();
-        src.buffer = createNoiseBuffer('brown');
-        src.loop = true;
-        const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 210;
-        src.connect(lp); lp.connect(ch.gainNode);
-        src.start(); ch.nodes.push(src);
+    // رابط کاربری کارها و آرشیو
+    const updateHeader = () => {
+      document.getElementById('persianDate').textContent = '📅 ' + formatJalali(new Date(), { weekday: 'long', day: 'numeric', month: 'long' });
+      document.getElementById('headerPartsCount').textContent = toFaDigits(state.todayParts.count);
+    };
 
-        const crackleBuf = createNoiseBuffer('white', 1);
-        const spawnCrackle = () => {
-          if (!ch.active) return;
-          const now = audioCtx.currentTime;
-          const burst = audioCtx.createBufferSource();
-          burst.buffer = crackleBuf;
-          const hp = audioCtx.createBiquadFilter(); hp.type = 'bandpass';
-          hp.frequency.value = 2400 + Math.random() * 2600; hp.Q.value = 2.2;
-          const g = audioCtx.createGain();
-          g.gain.setValueAtTime(0.18 + Math.random() * 0.25, now);
-          g.gain.exponentialRampToValueAtTime(0.001, now + 0.018 + Math.random() * 0.02);
-          burst.connect(hp); hp.connect(g); g.connect(ch.gainNode);
-          burst.start(now, Math.random() * 0.8, 0.045);
-          ch.timers.push(setTimeout(spawnCrackle, 70 + Math.random() * 480));
-        };
-        spawnCrackle();
+    const renderTasks = () => {
+      const listEl = document.getElementById('top3List'), blEl = document.getElementById('backlogDrawer'), cnt = state.top3.length;
+      document.getElementById('top3Counter').textContent = `${toFaDigits(cnt)} / ${toFaDigits(MAX_MAIN_TASKS)}`;
+      document.getElementById('backlogCounter').textContent = toFaDigits(state.backlog.length);
+      document.getElementById('taskInput').placeholder = cnt >= MAX_MAIN_TASKS ? 'ظرفیت ۶ کار پر است (افزودن به فهرست انتظار)...' : 'پارت درسی یا کار مهمت رو بنویس...';
 
-      } else if (type === 'stream') {
-        const src = audioCtx.createBufferSource();
-        src.buffer = createNoiseBuffer('pink');
-        src.loop = true;
-        const bp1 = audioCtx.createBiquadFilter(); bp1.type = 'bandpass'; bp1.frequency.value = 650; bp1.Q.value = 1.4;
-        const lfo1 = audioCtx.createOscillator(); const lfoGain1 = audioCtx.createGain();
-        lfo1.frequency.value = 0.22; lfoGain1.gain.value = 320;
-        lfo1.connect(lfoGain1); lfoGain1.connect(bp1.frequency);
+      listEl.innerHTML = cnt === 0
+        ? `<div style="text-align:center; padding:28px 14px; color:var(--text-muted); border:1px dashed var(--border); border-radius:var(--radius-md); font-size:0.9rem;">برنامه‌ای در لیست نیست! تا ۶ کار مهم امروزت رو بنویس یا از «آرشیو» یکی رو بیار.</div>`
+        : state.top3.map(t => {
+            const isF = state.activeFocusTaskId === t.id;
+            return `<div class="task-item ${t.completed ? 'completed' : ''} ${isF ? 'is-focus-target' : ''}" data-id="${t.id}">
+              <button type="button" class="check-btn" data-action="toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></button>
+              <div class="task-body"><span class="task-text">${escapeHtml(t.text)}</span>${isF ? '<span class="task-focus-tag">🎯 متصل به تایمر</span>' : ''}</div>
+              <div class="task-actions">
+                <button type="button" class="mini-btn focus-btn ${isF ? 'active' : ''}" data-action="focus" title="اتصال به تایمر">🎯</button>
+                <button type="button" class="mini-btn del-btn" data-action="delete" title="حذف">✕</button>
+              </div>
+            </div>`;
+          }).join('');
 
-        const lp2 = audioCtx.createBiquadFilter(); lp2.type = 'lowpass'; lp2.frequency.value = 420;
-        const lfo2 = audioCtx.createOscillator(); const lfoGain2 = audioCtx.createGain();
-        lfo2.frequency.value = 0.08; lfoGain2.gain.value = 250;
-        lfo2.connect(lfoGain2); lfoGain2.connect(lp2.frequency);
+      blEl.innerHTML = state.backlog.length === 0
+        ? `<div style="font-size:0.84rem; color:var(--text-muted); padding:6px;">فهرست انتظار خالی است.</div>`
+        : state.backlog.map(i => `<div class="backlog-item" data-id="${i.id}"><span>${escapeHtml(i.text)}</span><div style="display:flex; gap:4px;"><button type="button" class="mini-btn" data-action="promote" title="انتقال به لیست اصلی">↑</button><button type="button" class="mini-btn del-btn" data-action="del-backlog" title="حذف">✕</button></div></div>`).join('');
 
-        src.connect(bp1); bp1.connect(ch.gainNode);
-        src.connect(lp2); lp2.connect(ch.gainNode);
-        src.start(); lfo1.start(); lfo2.start();
-        ch.nodes.push(src, lfo1, lfo2);
+      const act = state.top3.find(t => t.id === state.activeFocusTaskId);
+      document.getElementById('activeTaskLabel').textContent = act ? act.text : 'روی 🎯 یک کار کلیک کن';
+      document.getElementById('focusTaskBadge').textContent = `🎯 ${act ? act.text : 'تمرکز آزاد'}`;
+    };
 
-      } else if (type === 'library') {
-        const src = audioCtx.createBufferSource();
-        src.buffer = createNoiseBuffer('brown');
-        src.loop = true;
-        const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 340;
-        const peak = audioCtx.createBiquadFilter(); peak.type = 'peaking'; peak.frequency.value = 180; peak.gain.value = 4;
-        src.connect(lp); lp.connect(peak); peak.connect(ch.gainNode);
-        src.start(); ch.nodes.push(src);
+    document.getElementById('top3List').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action]'); if (!btn) return;
+      const id = btn.closest('.task-item').dataset.id, act = btn.dataset.action;
+      if (act === 'toggle') {
+        const t = state.top3.find(x => x.id === id); if (!t) return;
+        t.completed = !t.completed;
+        if (t.completed) {
+          playSfx('check'); recordActivity('task', 1);
+          state.archive.unshift({ text: t.text, jalaliDate: formatJalali(new Date(), { day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' }) });
+          if (state.archive.length > 150) state.archive.length = 150;
+        } else playSfx('click');
+      } else if (act === 'focus') {
+        playSfx('click'); state.activeFocusTaskId = state.activeFocusTaskId === id ? null : id;
+      } else if (act === 'delete') {
+        playSfx('click'); state.top3 = state.top3.filter(x => x.id !== id);
+        if (state.activeFocusTaskId === id) state.activeFocusTaskId = state.top3[0]?.id || null;
+      }
+      saveState(); renderTasks();
+    });
 
-      } else if (type === 'pad') {
-        const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 420;
-        const lfo = audioCtx.createOscillator(); const lfoGain = audioCtx.createGain();
-        lfo.frequency.value = 0.065; lfoGain.gain.value = 180;
-        lfo.connect(lfoGain); lfoGain.connect(lp.frequency);
-        lfo.start(); ch.nodes.push(lfo);
+    document.getElementById('backlogDrawer').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-action]'); if (!btn) return;
+      const id = btn.closest('.backlog-item').dataset.id, act = btn.dataset.action;
+      if (act === 'promote') {
+        if (state.top3.length >= MAX_MAIN_TASKS) return showToast('ظرفیت ۶ کار اصلی پر است!');
+        const idx = state.backlog.findIndex(x => x.id === id);
+        if (idx > -1) { const [it] = state.backlog.splice(idx, 1); state.top3.push({ id: it.id, text: it.text, completed: false }); playSfx('click'); }
+      } else if (act === 'del-backlog') { playSfx('click'); state.backlog = state.backlog.filter(x => x.id !== id); }
+      saveState(); renderTasks();
+    });
 
-        [130.81, 196.00, 246.94, 293.66].forEach((f, idx) => {
-          const osc = audioCtx.createOscillator();
-          const g = audioCtx.createGain();
-          osc.type = idx === 0 ? 'triangle' : 'sine';
-          osc.frequency.value = f;
-          osc.detune.value = (idx % 2 === 0 ? 1 : -1) * 4;
-          g.gain.value = idx === 0 ? 0
+    document.getElementById('addTaskForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const inp = document.getElementById('taskInput'), txt = inp.value.trim(); if (!txt) return;
+      const nid = 't_' + Date.now();
+      if (state.top3.length < MAX_MAIN_TASKS) { state.top3.push({ id: nid, text: txt, completed: false }); if (!state.activeFocusTaskId) state.activeFocusTaskId = nid; }
+      else { state.backlog.push({ id: nid, text: txt }); document.getElementById('backlogDrawer').classList.add('open'); showToast('به فهرست انتظار اضافه شد'); }
+      playSfx('click'); inp.value = ''; saveState(); renderTasks();
+    });
+
+    document.getElementById('backlogToggleBtn').addEventListener('click', () => { playSfx('click'); document.getElementById('backlogDrawer').classList.toggle('open'); });
+    document.getElementById('clearDoneBtn').addEventListener('click', () => {
+      const n = state.top3.length; state.top3 = state.top3.filter(t => !t.completed);
+      if (state.top3.length < n) {
+        playSfx('click'); if (!state.top3.some(t => t.id === state.activeFocusTaskId)) state.activeFocusTaskId = state.top3[0]?.id || null;
+        saveState(); renderTasks(); showToast('کارهای تیک‌خورده به آرشیو منتقل شدند');
+      }
+    });
+
+    document.getElementById('saveRoutineBtn').addEventListener('click', () => {
+      const all = [...state.top3.map(t => t.text), ...state.backlog.map(b => b.text)];
+      if (!all.length) return showToast('ابتدا چند کار اضافه کن');
+      const name = prompt('یک نام برای این برنامه بذار:', 'برنامه درسی من');
+      if (!name || !name.trim()) return;
+      state.routines.unshift({ id: 'r_' + Date.now(), name: name.trim(), tasks: all });
+      saveState(); showToast('برنامه ذخیره شد ✅');
+    });
+
+    const renderArchiveModal = () => {
+      document.getElementById('routinesList').innerHTML = state.routines.length === 0
+        ? '<div style="font-size:0.85rem; color:var(--text-muted); margin-top:8px;">هنوز روتینی ذخیره نکردی.</div>'
+        : state.routines.map(r => `<div class="routine-chip" data-rid="${r.id}"><div><strong>${escapeHtml(r.name)}</strong><div style="font-size:0.78rem; color:var(--text-secondary);">${toFaDigits(r.tasks.length)} کار</div></div><div style="display:flex; gap:6px;"><button type="button" class="btn-chip active" data-raction="load" style="padding:6px 12px; font-size:0.8rem;">بارگذاری</button><button type="button" class="mini-btn del-btn" data-raction="del">✕</button></div></div>`).join('');
+      document.getElementById('archiveList').innerHTML = state.archive.length === 0
+        ? '<div style="font-size:0.85rem; color:var(--text-muted); margin-top:8px;">هنوز کار انجام‌شده‌ای آرشیو نشده.</div>'
+        : state.archive.map(i => `<div class="routine-chip" style="padding:8px 12px;"><span>✅ ${escapeHtml(i.text)}</span><span style="font-size:0.75rem; color:var(--text-muted);">${i.jalaliDate}</span></div>`).join('');
+    };
+
+    document.getElementById('routinesList').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-raction]'); if (!btn) return;
+      const rid = btn.closest('.routine-chip').dataset.rid;
+      if (btn.dataset.raction === 'load') {
+        const r = state.routines.find(x => x.id === rid); if (!r) return;
+        const tasks = r.tasks.map((txt, idx) => ({ id: 't_' + Date.now() + '_' + idx, text: txt, completed: false }));
+        state.top3 = tasks.slice(0, MAX_MAIN_TASKS); state.backlog = tasks.slice(MAX_MAIN_TASKS).map(t => ({ id: t.id, text: t.text }));
+        state.activeFocusTaskId = state.top3[0]?.id || null; saveState(); renderTasks();
+        document.getElementById('archiveModal').classList.remove('open'); showToast(`برنامه «${r.name}» بارگذاری شد`);
+      } else {
+        state.routines = state.routines.filter(x => x.id !== rid); saveState(); renderArchiveModal();
+      }
+    });
+
+    document.getElementById('archiveBtn').addEventListener('click', () => { playSfx('click'); renderArchiveModal(); document.getElementById('archiveModal').classList.add('open'); });
+    document.getElementById('closeArchiveBtn').addEventListener('click', () => document.getElementById('archiveModal').classList.remove('open'));
+    document.getElementById('archiveModal').addEventListener('click', (e) => { if (e.target.id === 'archiveModal') e.target.classList.remove('open'); });
+    document.getElementById('exportBackupBtn').addEventListener('click', () => { dlTextFile(`hamghadam-backup-${getLocalDateKey()}.json`, JSON.stringify(state, null, 2), 'application/json'); showToast('فایل بکاپ دانلود شد'); });
+    document.getElementById('importBackupInput').addEventListener('change', (e) => {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          const d = JSON.parse(r.result);
+          if (d && typeof d === 'object') {
+            state = { ...cloneObj(defaultState), ...d };
+            if (!THEMES.some(x => x.id === state.theme)) state.theme = 'studio';
+            saveState(); applyTheme(); updateHeader(); renderTasks(); renderHeatmap(); renderArchiveModal(); showToast('اطلاعات بازیابی شد ✅');
+          }
+        } catch { showToast('فایل بکاپ معتبر نیست!'); }
+      };
+      r.readAsText(f); e.target.value = '';
+    });
+
+    // تایمر + تمرکز عمیق + آلارم و ویبره
+    const CIRCLE_LEN = 2 * Math.PI * 120;
+    let timerDurationSec = 90 * 60, remainingSec = timerDurationSec, timerRunning = false, timerInterval = null, endTimestamp = null;
+    let alarmInterval = null, alarmAutoStop = null;
+
+    const triggerVib = () => { try { if ('vibrate' in navigator) navigator.vibrate([420, 180, 420, 180, 650]); } catch {} };
+    const stopAlarm = () => {
+      clearInterval(alarmInterval); clearTimeout(alarmAutoStop); alarmInterval = null;
+      try { if ('vibrate' in navigator) navigator.vibrate(0); } catch {}
+      document.getElementById('alarmModal').classList.remove('open');
+    };
+    const triggerAlarm = (mins, isTest = false) => {
+      stopAlarm();
+      document.getElementById('alarmDesc').textContent = isTest
+        ? 'این یک تست آلارم و ویبره هست! وقتی پارتت تموم بشه دقیقاً همین زنگ و ویبره اجرا میشه.'
+        : `آفرین! ${toFaDigits(mins)} دقیقه مطالعه عمیق ثبت شد. الان وقت استراحت واقعی هست.`;
+      document.getElementById('alarmModal').classList.add('open');
+      playAlarmChime(); triggerVib();
+      alarmInterval = setInterval(() => { playAlarmChime(); triggerVib(); }, 2200);
+      alarmAutoStop = setTimeout(stopAlarm, 60000);
+      if (!isTest) { try { if ('Notification' in window && Notification.permission === 'granted') new Notification('⏰ هم‌قدم — وقت پارت تموم شد!', { body: `${toFaDigits(mins)} دقیقه تمرکز ثبت شد.` }); } catch {} }
+    };
+    document.getElementById('dismissAlarmBtn').addEventListener('click', stopAlarm);
+    document.getElementById('testAlarmBtn').addEventListener('click', () => triggerAlarm(0, true));
+
+    let wakeLock = null;
+    const requestWakeLock = async () => { try { if ('wakeLock' in navigator && !wakeLock) wakeLock = await navigator.wakeLock.request('screen'); } catch {} };
+    const releaseWakeLock = async () => { try { if (wakeLock) { await wakeLock.release(); wakeLock = null; } } catch {} };
+    const enterFocusMode = () => { document.body.classList.add('focus-mode'); requestWakeLock(); };
+    const exitFocusMode = () => { document.body.classList.remove('focus-mode'); releaseWakeLock(); };
+
+    const updateTimerUI = () => {
+      const m = toFaDigits(String(Math.floor(remainingSec / 60)).padStart(2, '0'));
+      const s = toFaDigits(String(remainingSec % 60).padStart(2, '0'));
+      const fmt = `${m}:${s}`;
+      document.getElementById('timerDisplay').textContent = fmt;
+      const ratio = 1 - (remainingSec / Math.max(1, timerDurationSec));
+      const c = document.getElementById('timerCircle');
+      c.style.strokeDasharray = CIRCLE_LEN; c.style.strokeDashoffset = CIRCLE_LEN * ratio;
+      document.getElementById('focusMinutes').textContent = m;
+      document.getElementById('focusSeconds').textContent = s;
+      document.getElementById('focusProgressFill').style.width = `${Math.min(100, Math.max(0, ratio * 100))}%`;
+      document.title = timerRunning ? `${fmt} — هم‌قدم` : 'هم‌قدم | میز کار هوشمند مطالعه';
+    };
+
+    const setRunningState = (run) => {
+      const btn = document.getElementById('timerToggleBtn'), fBtn = document.getElementById('focusPlayToggleBtn'), col = document.getElementById('focusColon');
+      btn.classList.toggle('running', run);
+      document.getElementById('playBtnIcon').textContent = run ? '⏸' : '▶';
+      document.getElementById('playBtnText').textContent = run ? 'توقف موقت' : 'شروع پارت';
+      fBtn.textContent = run ? '⏸ توقف موقت' : '▶ ادامه پارت';
+      col.classList.toggle('paused', !run);
+    };
+
+    const stopTimer = () => { timerRunning = false; clearInterval(timerInterval); setRunningState(false); updateTimerUI(); };
+    const startTimer = () => {
+      if (remainingSec <= 0) remainingSec = timerDurationSec;
+      timerRunning = true; endTimestamp = Date.now() + remainingSec * 1000;
+      setRunningState(true); enterFocusMode();
+      try { if ('Notification' in window && Notification.permission === 'default') Notification.requestPermission(); } catch {}
+      timerInterval = setInterval(() => {
+        const diff = Math.round((endTimestamp - Date.now()) / 1000);
+        if (diff <= 0) {
+          remainingSec = 0; stopTimer(); exitFocusMode();
+          const mins = Math.round(timerDurationSec / 60);
+          recordActivity('focus', mins);
+          if (mins >= 25) { state.todayParts.count += 1; saveState(); updateHeader(); }
+          triggerAlarm(mins, false);
+          remainingSec = timerDurationSec; updateTimerUI();
+        } else { remainingSec = diff; updateTimerUI(); }
+      }, 350);
+    };
+
+    document.getElementById('timerToggleBtn').addEventListener('click', () => { playSfx('click'); timerRunning ? stopTimer() : startTimer(); });
+    document.getElementById('focusPlayToggleBtn').addEventListener('click', () => { playSfx('click'); timerRunning ? stopTimer() : startTimer(); });
+    document.getElementById('timerResetBtn').addEventListener('click', () => { playSfx('click'); stopTimer(); remainingSec = timerDurationSec; updateTimerUI(); });
+    document.querySelectorAll('.preset-btn').forEach(b => b.addEventListener('click', () => {
+      playSfx('click'); stopTimer();
+      document.querySelectorAll('.preset-btn').forEach(x => x.classList.remove('active'));
+      b.classList.add('active'); timerDurationSec = parseInt(b.dataset.mins, 10) * 60; remainingSec = timerDurationSec; updateTimerUI();
+    }));
+    document.getElementById('plus5Btn').addEventListener('click', () => { playSfx('click'); timerDurationSec += 300; remainingSec += 300; if (timerRunning) endTimestamp += 300000; updateTimerUI(); });
+    document.getElementById('minus5Btn').addEventListener('click', () => { if (remainingSec <= 300) return; playSfx('click'); timerDurationSec = Math.max(60, timerDurationSec-300); remainingSec = Math.max(60, remainingSec-300); if (timerRunning) endTimestamp -= 300000; updateTimerUI(); });
+    document.getElementById('focusModeBtn').addEventListener('click', () => { playSfx('click'); enterFocusMode(); });
+    document.getElementById('exitFocusBtn').addEventListener('click', () => { playSfx('click'); exitFocusMode(); });
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && document.body.classList.contains('focus-mode')) { wakeLock = null; requestWakeLock(); } });
+
+    const applyTheme = () => {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      const t = THEMES.find(x => x.id === state.theme) || THEMES[0];
+      document.getElementById('themeCycleBtn').textContent = `🎨 تم: ${t.label}`;
+    };
+    document.getElementById('themeCycleBtn').addEventListener('click', () => {
+      playSfx('click');
+      state.theme = THEMES[(THEMES.findIndex(x => x.id === state.theme) + 1) % THEMES.length].id;
+      saveState(); applyTheme();
+    });
+    document.getElementById('sfxToggleBtn').addEventListener('click', () => {
+      state.sfxEnabled = !state.sfxEnabled; if (state.sfxEnabled) playSfx('click');
+      document.getElementById('sfxToggleBtn').classList.toggle('active', state.sfxEnabled); saveState();
+    });
+
+    const renderHeatmap = () => {
+      const grid = document.getElementById('heatmapGrid'), info = document.getElementById('heatmapHoverInfo');
+      grid.innerHTML = '';
+      const today = new Date(); today.setHours(0,0,0,0);
+      const tKey = getLocalDateKey(today), pDay = (today.getDay() + 1) % 7, back = 63 + pDay;
+      const start = new Date(today); start.setDate(today.getDate() - back);
+
+      let totalDone = 0; Object.values(state.history).forEach(h => totalDone += (h.tasks || 0));
+      let streak = 0; const cd = new Date(today);
+      while (true) {
+        const k = getLocalDateKey(cd), e = state.history[k];
+        if (e && (e.tasks > 0 || e.focusMins > 0)) { streak++; cd.setDate(cd.getDate()-1); }
+        else if (k === tKey) cd.setDate(cd.getDate()-1);
+        else break;
+      }
+      document.getElementById('streakStat').textContent = `${toFaDigits(streak)} روز`;
+      document.getElementById('todayFocusStat').textContent = `${toFaDigits(state.history[tKey]?.focusMins || 0)} د`;
+      document.getElementById('totalDoneStat').textContent = toFaDigits(totalDone);
+
+      for (let i = 0; i <= back; i++) {
+        const d = new Date(start); d.setDate(start.getDate() + i);
+        const k = getLocalDateKey(d), data = state.history[k] || { tasks: 0, focusMins: 0 };
+        const sc = data.tasks + Math.floor(data.focusMins / 25);
+        const lv = sc >= 6 ? 4 : sc >= 4 ? 3 : sc >= 2 ? 2 : sc >= 1 ? 1 : 0;
+        const c = document.createElement('div');
+        c.className = 'heat-cell' + (k === tKey ? ' is-today' : '');
+        if (lv) c.dataset.level = lv;
+        const sm = `${formatJalali(d, { day:'numeric', month:'long' })}: ${toFaDigits(data.tasks)} کار، ${toFaDigits(data.focusMins)} د`;
+        c.title = sm; c.addEventListener('mouseenter', () => { info.textContent = sm; });
+        grid.appendChild(c);
+      }
+    };
+
+    applyTheme();
+    document.getElementById('sfxToggleBtn').classList.toggle('active', state.sfxEnabled);
+    updateHeader();
+    renderTasks();
+    updateTimerUI();
+    renderHeatmap();
+    renderStudyTips('all');
+  </script>
+</body>
+</html>
